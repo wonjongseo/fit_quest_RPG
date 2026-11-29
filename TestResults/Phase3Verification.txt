@@ -1,0 +1,19 @@
+Phase 3 기능 및 첫 주 경험 검증 — 2026-11-24 (Asia/Tokyo)
+
+Unity EditMode: 52/52 Passed (EditMode-Retention-Final.xml)
+- 직업, 스킬, 장비 강화, 지역별 전투 패턴
+- v3/v4 마이그레이션, 건강 지급 원장 유지
+- 산책 목표, 쉬는 날, 중복 보상, 첫 무기, 장식 해금
+- 보상 요약 UI
+
+Unity PlayMode: 7/7 Passed (PlayMode-Retention-Verified.xml). Added actual recorded-step claim, duplicate prevention, first weapon, and battle aura display.
+- Bootstrap/Main, 버튼, 저장 재진입, 백그라운드 흐름
+- 신규 성장 보상 표시 모달
+
+iOS: 최종 Unity iOS 내보내기 성공, 일반 iPhone 대상 Xcode 전체 빌드 성공, codesign 검증 통과. 연결된 iPhone 15에 앱 업데이트 설치와 실행 성공. 설치는 기존 저장을 유지하도록 앱을 업데이트했다.
+
+미검증:
+- Android Phase 3 빌드와 실기기
+- iPhone에서 v4 저장 업데이트 및 신규 버튼 실사용 결과
+- 장기간 플레이/첫 주 사용자 유지율
+- 다운로드 수요. 기능 완료가 다운로드·재방문을 보장하지 않음.

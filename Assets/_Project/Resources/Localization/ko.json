@@ -1,0 +1,864 @@
+{
+  "Entries": [
+    {
+      "Key": "Battle",
+      "Value": "전투"
+    },
+    {
+      "Key": "Character",
+      "Value": "캐릭터"
+    },
+    {
+      "Key": "Activity",
+      "Value": "활동"
+    },
+    {
+      "Key": "Quest",
+      "Value": "퀘스트"
+    },
+    {
+      "Key": "Shop",
+      "Value": "상점"
+    },
+    {
+      "Key": "SET",
+      "Value": "설정"
+    },
+    {
+      "Key": "SYNC",
+      "Value": "동기화"
+    },
+    {
+      "Key": "MOCK +1,000 STEPS",
+      "Value": "가상 걸음 +1,000"
+    },
+    {
+      "Key": "header",
+      "Value": "핏퀘스트 · 레벨 {0}\n골드 {1:N0}   보석 {2:N0}"
+    },
+    {
+      "Key": "summary",
+      "Value": "스테이지 {0} · {1}/{2} {3}\n오늘 {4:N0}걸음\n운동 경험치 {5:N0}"
+    },
+    {
+      "Key": "boss",
+      "Value": "보스"
+    },
+    {
+      "Key": "slime",
+      "Value": "숲 슬라임"
+    },
+    {
+      "Key": "guardian",
+      "Value": "숲의 수호자"
+    },
+    {
+      "Key": "battle_detail",
+      "Value": "자동 전투 · {0}\n캐릭터 체력 {1}/{2}   적 체력 {3}/{4}\n{5}"
+    },
+    {
+      "Key": "character_detail",
+      "Value": "레벨 {0} · 경험치 {1}/{2}\n체력 {3}/{4}  공격 {5}  방어 {6}\n민첩 {7:F1}  치명타 {8:P0}  스태미나 {9}\n성장 포인트 {10}"
+    },
+    {
+      "Key": "activity_detail",
+      "Value": "활동 · {0}\n오늘 {1:N0}걸음 · 누적 운동 경험치 {2:N0}\n{3}"
+    },
+    {
+      "Key": "mock",
+      "Value": "시뮬레이션 · 가상 데이터"
+    },
+    {
+      "Key": "unavailable",
+      "Value": "건강 데이터 미연동"
+    },
+    {
+      "Key": "quest_detail",
+      "Value": "퀘스트\n추후 업데이트 예정 (3단계)"
+    },
+    {
+      "Key": "shop_detail",
+      "Value": "상점\n추후 업데이트 예정 (4단계)"
+    },
+    {
+      "Key": "hero",
+      "Value": "캐릭터"
+    },
+    {
+      "Key": "enemy",
+      "Value": "적"
+    },
+    {
+      "Key": "critical",
+      "Value": "치명타"
+    },
+    {
+      "Key": "synced",
+      "Value": "동기화 완료 · 경험치 +{0}"
+    },
+    {
+      "Key": "health_unavailable",
+      "Value": "이 기기에서 건강 데이터 서비스를 사용할 수 없습니다"
+    },
+    {
+      "Key": "save_error",
+      "Value": "저장하지 못했습니다. 저장 공간을 확인해 주세요."
+    },
+    {
+      "Key": "sync_error",
+      "Value": "건강 데이터를 동기화하지 못했습니다"
+    },
+    {
+      "Key": "load_error",
+      "Value": "저장 데이터를 불러올 수 없습니다"
+    },
+    {
+      "Key": "balance_error",
+      "Value": "게임 설정을 불러올 수 없습니다"
+    },
+    {
+      "Key": "language",
+      "Value": "언어"
+    },
+    {
+      "Key": "close",
+      "Value": "닫기"
+    },
+    {
+      "Key": "sound",
+      "Value": "소리: {0}"
+    },
+    {
+      "Key": "on",
+      "Value": "켜짐"
+    },
+    {
+      "Key": "off",
+      "Value": "꺼짐"
+    },
+    {
+      "Key": "settings_note",
+      "Value": "언어와 설정은 이 기기에 저장됩니다."
+    },
+    {
+      "Key": "journey_subtitle",
+      "Value": "오늘의 한 걸음, 새로운 모험"
+    },
+    {
+      "Key": "chapter",
+      "Value": "CHAPTER 01 · 새벽의 숲"
+    },
+    {
+      "Key": "forest_title",
+      "Value": "새벽의 숲  {0}"
+    },
+    {
+      "Key": "auto_label",
+      "Value": "자동 전투"
+    },
+    {
+      "Key": "encounter",
+      "Value": "{0} / {1}   ·   {2}"
+    },
+    {
+      "Key": "forest_enemy",
+      "Value": "숲속의 만남"
+    },
+    {
+      "Key": "today_steps",
+      "Value": "오늘의 걸음"
+    },
+    {
+      "Key": "steps_value",
+      "Value": "{0:N0} 걸음"
+    },
+    {
+      "Key": "step_goal",
+      "Value": "하루 목표 {0:N0}걸음 · 내 속도로 천천히"
+    },
+    {
+      "Key": "growth_small",
+      "Value": "성장 포인트\n{0:N0} P"
+    },
+    {
+      "Key": "grow_now",
+      "Value": "캐릭터 성장시키기"
+    },
+    {
+      "Key": "activity_view",
+      "Value": "활동 기록 보기"
+    },
+    {
+      "Key": "equipment",
+      "Value": "장비"
+    },
+    {
+      "Key": "traveler_level",
+      "Value": "모험가 · Lv {0}"
+    },
+    {
+      "Key": "stat_summary",
+      "Value": "공격력  {0}\n최대 체력  {1}\n방어력  {2}"
+    },
+    {
+      "Key": "forge_title",
+      "Value": "골드 강화"
+    },
+    {
+      "Key": "growth_title",
+      "Value": "걸음으로 쌓은 성장"
+    },
+    {
+      "Key": "growth_available",
+      "Value": "사용 가능 {0:N0} P · 운동으로 획득"
+    },
+    {
+      "Key": "gold_available",
+      "Value": "보유 골드 {0:N0}"
+    },
+    {
+      "Key": "attack_upgrade",
+      "Value": "공격 강화\n비용 {0:N0}"
+    },
+    {
+      "Key": "health_upgrade",
+      "Value": "체력 강화\n비용 {0:N0}"
+    },
+    {
+      "Key": "growth_tip",
+      "Value": "운동 포인트는 영구 능력치로 이어집니다.\n쉬어 가는 날에도 전투는 즐길 수 있어요."
+    },
+    {
+      "Key": "recent_steps",
+      "Value": "최근 7일의 걸음"
+    },
+    {
+      "Key": "no_history",
+      "Value": "아직 기록이 없어요. 첫 모험을 시작해 보세요."
+    },
+    {
+      "Key": "reward_history",
+      "Value": "받은 보상"
+    },
+    {
+      "Key": "source_exercise",
+      "Value": "운동"
+    },
+    {
+      "Key": "source_boss",
+      "Value": "보스"
+    },
+    {
+      "Key": "source_quest",
+      "Value": "퀘스트"
+    },
+    {
+      "Key": "source_offline",
+      "Value": "오프라인"
+    },
+    {
+      "Key": "reward_line",
+      "Value": "골드 {0} · 경험치 {1} · 성장 {2} P"
+    },
+    {
+      "Key": "quest_intro",
+      "Value": "작은 목표를 달성하고 보상을 받으세요.\n오늘의 목표는 매일 새로 시작됩니다."
+    },
+    {
+      "Key": "quest_walk",
+      "Value": "가벼운 산책"
+    },
+    {
+      "Key": "quest_journey",
+      "Value": "오늘의 모험"
+    },
+    {
+      "Key": "quest_hunt",
+      "Value": "숲의 수호자"
+    },
+    {
+      "Key": "quest_progress",
+      "Value": "진행 {0:N0} / {1:N0}"
+    },
+    {
+      "Key": "claimed",
+      "Value": "수령 완료"
+    },
+    {
+      "Key": "claim_gold",
+      "Value": "골드 {0} 받기"
+    },
+    {
+      "Key": "claim_growth",
+      "Value": "성장 포인트 2 P 받기"
+    },
+    {
+      "Key": "claim",
+      "Value": "보상 받기"
+    },
+    {
+      "Key": "offline_title",
+      "Value": "쉬는 동안의 모험"
+    },
+    {
+      "Key": "offline_detail",
+      "Value": "골드 {0:N0} 준비 완료\n최대 {1}시간까지 보관됩니다."
+    },
+    {
+      "Key": "equipment_intro",
+      "Value": "보스를 쓰러뜨리면 장비를 얻습니다.\n무기는 공격력, 방어구는 체력을 높여줍니다."
+    },
+    {
+      "Key": "empty_equipment",
+      "Value": "첫 보스가 장비를 지키고 있어요.\n스테이지를 완료해 보세요."
+    },
+    {
+      "Key": "weapon",
+      "Value": "여행자의 검"
+    },
+    {
+      "Key": "armor",
+      "Value": "숲의 망토"
+    },
+    {
+      "Key": "tier",
+      "Value": "등급 {0}"
+    },
+    {
+      "Key": "equipment_attack",
+      "Value": "공격력 +{0}"
+    },
+    {
+      "Key": "equipment_health",
+      "Value": "최대 체력 +{0}"
+    },
+    {
+      "Key": "equip",
+      "Value": "장착"
+    },
+    {
+      "Key": "equipped",
+      "Value": "장착 중"
+    },
+    {
+      "Key": "upgrade_done",
+      "Value": "한층 더 강해졌어요!"
+    },
+    {
+      "Key": "not_enough",
+      "Value": "재화가 부족합니다"
+    },
+    {
+      "Key": "quest_claimed",
+      "Value": "퀘스트 보상을 받았습니다"
+    },
+    {
+      "Key": "quest_not_ready",
+      "Value": "아직 목표를 달성하지 못했어요"
+    },
+    {
+      "Key": "offline_claimed",
+      "Value": "오프라인 보상 골드 +{0:N0}"
+    },
+    {
+      "Key": "earned_exercise",
+      "Value": "걸음이 힘이 되었어요 · 경험치 +{0}"
+    },
+    {
+      "Key": "stage_clear",
+      "Value": "스테이지 {0} 완료 · 새 장비 획득"
+    },
+    {
+      "Key": "level_up",
+      "Value": "레벨 {0} 달성!"
+    },
+    {
+      "Key": "connect_health",
+      "Value": "건강 데이터 연결"
+    },
+    {
+      "Key": "syncing",
+      "Value": "활동을 확인하고 있어요…"
+    },
+    {
+      "Key": "health_ready",
+      "Value": "건강 데이터 연결됨"
+    },
+    {
+      "Key": "health_empty",
+      "Value": "아직 읽을 수 있는 걸음 기록이 없어요"
+    },
+    {
+      "Key": "health_denied",
+      "Value": "걸음 수 읽기 권한이 필요합니다"
+    },
+    {
+      "Key": "health_not_connected",
+      "Value": "건강 데이터를 연결하면 걸음이 자동 반영됩니다"
+    },
+    {
+      "Key": "health_error",
+      "Value": "조회에 실패했습니다. 잠시 후 다시 시도해 주세요."
+    },
+    {
+      "Key": "welcome_title",
+      "Value": "당신의 걸음이, 모험이 되도록"
+    },
+    {
+      "Key": "welcome_body",
+      "Value": "걷고 돌아오면 캐릭터가 강해집니다.\n\n걸음으로 성장 포인트를 모으고, 전투로 골드와 장비를 얻으세요.\n\n운동하지 않는 날에도 편하게 즐길 수 있어요."
+    },
+    {
+      "Key": "start_later",
+      "Value": "나중에 연결하기"
+    },
+    {
+      "Key": "agree_connect",
+      "Value": "설명 확인 후 연결"
+    },
+    {
+      "Key": "health_explanation",
+      "Value": "읽는 항목: 걸음 수·이동 거리·운동 시간·활동 칼로리·수면 시간\n걸음 수는 경험치와 성장 포인트 지급에, 나머지는 활동 표시에 사용합니다.\n\n최근 7일을 조회하며 건강 기록을 수정하거나 외부 서버·광고에 전송하지 않습니다. 일부 권한만 허용해도 게임을 이용할 수 있습니다. 표시할 수 없는 항목은 —로 표시합니다."
+    },
+    {
+      "Key": "privacy",
+      "Value": "데이터 이용 안내"
+    },
+    {
+      "Key": "privacy_body",
+      "Value": "걸음 수의 날짜별 보상 기준과 지급 기록은 이 기기에 저장합니다. 추가 건강 항목은 조회 후 화면에 표시하며 저장 파일에는 보관하지 않습니다.\n\n건강 데이터는 광고 타기팅이나 외부 서버 전송에 사용하지 않습니다. iOS 건강 앱 또는 Health Connect에서 권한을 철회할 수 있습니다.\n\n앱 데이터 삭제 시 진행도 삭제됩니다. 의료·진단 서비스가 아닙니다."
+    },
+    {
+      "Key": "simulation_label",
+      "Value": "플레이 테스트 · 가상 활동 데이터"
+    },
+    {
+      "Key": "boss_warning",
+      "Value": "강한 공격 준비!"
+    },
+    {
+      "Key": "journey_title",
+      "Value": "모험의 발자취"
+    },
+    {
+      "Key": "journey_stage",
+      "Value": "숲 {0} 스테이지 첫 클리어"
+    },
+    {
+      "Key": "journey_next",
+      "Value": "다음 목표 · 숲 {0} 클리어"
+    },
+    {
+      "Key": "journey_ready",
+      "Value": "목표 달성 · 퀘스트에서 보상 받기"
+    },
+    {
+      "Key": "journey_complete",
+      "Value": "숲의 개척자 · 모든 모험 목표 달성"
+    },
+    {
+      "Key": "journey_claimed",
+      "Value": "첫 클리어 보상을 받았습니다."
+    },
+    {
+      "Key": "journey_locked",
+      "Value": "스테이지 {0} 클리어 후 수령"
+    },
+    {
+      "Key": "source_journey",
+      "Value": "모험 업적"
+    },
+    {
+      "Key": "recovering",
+      "Value": "휴식 중 · {0}초"
+    },
+    {
+      "Key": "defeat_tip",
+      "Value": "잠시 쉬고 다시 도전합니다. 강화하거나 장비를 확인해 보세요."
+    },
+    {
+      "Key": "save_warning",
+      "Value": "저장 실패 · 공간을 확인하고 앱을 닫기 전에 다시 저장하세요."
+    },
+    {
+      "Key": "load_blocked",
+      "Value": "진행 데이터를 불러올 수 없습니다"
+    },
+    {
+      "Key": "load_blocked_body",
+      "Value": "저장 파일을 초기화하지 않고 보존했습니다. 공간을 확인한 뒤 다시 시도해 주세요. 문제가 계속되면 저장 파일을 백업하고 지원을 요청해 주세요."
+    },
+    {
+      "Key": "retry_load",
+      "Value": "다시 불러오기"
+    },
+    {
+      "Key": "distance_value",
+      "Value": "이동 거리  {0:F2} km"
+    },
+    {
+      "Key": "exercise_value",
+      "Value": "운동 시간  {0:F0} 분"
+    },
+    {
+      "Key": "calories_value",
+      "Value": "활동 칼로리  {0:F0} kcal"
+    },
+    {
+      "Key": "sleep_value",
+      "Value": "수면 시간  {0:F1} 시간"
+    },
+    {
+      "Key": "distance_missing",
+      "Value": "이동 거리  —"
+    },
+    {
+      "Key": "exercise_missing",
+      "Value": "운동 시간  —"
+    },
+    {
+      "Key": "calories_missing",
+      "Value": "활동 칼로리  —"
+    },
+    {
+      "Key": "sleep_missing",
+      "Value": "수면 시간  —"
+    },
+    {
+      "Key": "job_adventurer",
+      "Value": "모험가"
+    },
+    {
+      "Key": "job_warrior",
+      "Value": "전사"
+    },
+    {
+      "Key": "job_ranger",
+      "Value": "궁수"
+    },
+    {
+      "Key": "job_guardian",
+      "Value": "수호자"
+    },
+    {
+      "Key": "job_desc_warrior",
+      "Value": "공격 강화 · 강타"
+    },
+    {
+      "Key": "job_desc_ranger",
+      "Value": "빠른 공격 · 연사"
+    },
+    {
+      "Key": "job_desc_guardian",
+      "Value": "방어 강화 · 회복 공격"
+    },
+    {
+      "Key": "job_status",
+      "Value": "직업: {0} · Lv.{1} 해금"
+    },
+    {
+      "Key": "job_select",
+      "Value": "선택"
+    },
+    {
+      "Key": "job_changed",
+      "Value": "직업을 변경했습니다."
+    },
+    {
+      "Key": "skill_adventurer",
+      "Value": "직업 선택 필요"
+    },
+    {
+      "Key": "skill_warrior",
+      "Value": "강타"
+    },
+    {
+      "Key": "skill_ranger",
+      "Value": "연사"
+    },
+    {
+      "Key": "skill_guardian",
+      "Value": "수호의 일격"
+    },
+    {
+      "Key": "skill_status",
+      "Value": "{0} · 스킬 Lv.{1}"
+    },
+    {
+      "Key": "skill_cooldown",
+      "Value": "자동 발동 · 재사용까지 {0:F1}초"
+    },
+    {
+      "Key": "skill_auto_on",
+      "Value": "자동 스킬 켜짐"
+    },
+    {
+      "Key": "skill_auto_off",
+      "Value": "자동 스킬 꺼짐"
+    },
+    {
+      "Key": "skill_upgrade",
+      "Value": "강화 · 성장 {0}"
+    },
+    {
+      "Key": "skill_used",
+      "Value": "{0} 발동!"
+    },
+    {
+      "Key": "region_forest",
+      "Value": "시작의 숲"
+    },
+    {
+      "Key": "region_ruins",
+      "Value": "황혼의 유적"
+    },
+    {
+      "Key": "region_frost",
+      "Value": "서리 협곡"
+    },
+    {
+      "Key": "region_volcano",
+      "Value": "잿불 산맥"
+    },
+    {
+      "Key": "region_stage",
+      "Value": "{0} · {1}"
+    },
+    {
+      "Key": "region_progress",
+      "Value": "{0} · {1}단계부터 · {2}"
+    },
+    {
+      "Key": "region_open",
+      "Value": "개방"
+    },
+    {
+      "Key": "region_locked",
+      "Value": "잠김"
+    },
+    {
+      "Key": "inventory_count",
+      "Value": "인벤토리 · {0}개"
+    },
+    {
+      "Key": "enhance_cost",
+      "Value": "강화\n{0} 골드"
+    },
+    {
+      "Key": "enhance_max",
+      "Value": "강화 완료"
+    },
+    {
+      "Key": "monster_forest",
+      "Value": "숲 슬라임"
+    },
+    {
+      "Key": "monster_forest_boss",
+      "Value": "숲의 수호자"
+    },
+    {
+      "Key": "monster_ruins",
+      "Value": "유적 슬라임"
+    },
+    {
+      "Key": "monster_ruins_boss",
+      "Value": "유적 파수꾼"
+    },
+    {
+      "Key": "monster_frost",
+      "Value": "서리 슬라임"
+    },
+    {
+      "Key": "monster_frost_boss",
+      "Value": "서리 거인"
+    },
+    {
+      "Key": "monster_volcano",
+      "Value": "잿불 슬라임"
+    },
+    {
+      "Key": "monster_volcano_boss",
+      "Value": "잿불 군주"
+    },
+    {
+      "Key": "walk_journey",
+      "Value": "첫 일곱 번의 산책"
+    },
+    {
+      "Key": "walk_intro",
+      "Value": "쉬어도 괜찮아요. 오늘 걸은 만큼 성장하고, 산책 보상을 받아요."
+    },
+    {
+      "Key": "walk_goal",
+      "Value": "오늘 목표 · {0:N0}걸음"
+    },
+    {
+      "Key": "walk_progress",
+      "Value": "{0:N0} / {1:N0}걸음"
+    },
+    {
+      "Key": "walk_button",
+      "Value": "오늘 산책 보상 받기"
+    },
+    {
+      "Key": "walk_reward",
+      "Value": "{0}번째 산책 · 골드 {1} · 성장 포인트 {2}"
+    },
+    {
+      "Key": "walk_count",
+      "Value": "{0} / 7번의 산책"
+    },
+    {
+      "Key": "walk_received",
+      "Value": "오늘 산책 보상을 받았어요!"
+    },
+    {
+      "Key": "walk_goal_label",
+      "Value": "목표를 골라 주세요"
+    },
+    {
+      "Key": "walk_aura_label",
+      "Value": "모험가의 장식"
+    },
+    {
+      "Key": "aura_none",
+      "Value": "없음"
+    },
+    {
+      "Key": "aura_lantern",
+      "Value": "반딧불 등불"
+    },
+    {
+      "Key": "aura_dawn",
+      "Value": "새벽빛"
+    },
+    {
+      "Key": "aura_locked",
+      "Value": "산책 {0}회 달성 시 장식 해금"
+    },
+    {
+      "Key": "activity_receipt",
+      "Value": "산책의 힘! +{0} XP\n성장 포인트 +{1}\n{2}"
+    },
+    {
+      "Key": "receipt_level",
+      "Value": "레벨 +{0}"
+    },
+    {
+      "Key": "receipt_stats",
+      "Value": "공격 +{0} · 최대 HP +{1}"
+    },
+    {
+      "Key": "chapter_next",
+      "Value": "다음 장까지 보스 {0}마리"
+    },
+    {
+      "Key": "chapter_ready",
+      "Value": "새 지역이 열렸어요!"
+    },
+    {
+      "Key": "walk_goal_500",
+      "Value": "가볍게 · 500"
+    },
+    {
+      "Key": "walk_goal_1000",
+      "Value": "든든하게 · 1,000"
+    },
+    {
+      "Key": "walk_goal_2000",
+      "Value": "도전 · 2,000"
+    },
+    {
+      "Key": "walk_first_title",
+      "Value": "첫 산책"
+    },
+    {
+      "Key": "walk_first_body",
+      "Value": "쉬어도 괜찮아요. 걷는 날마다 목표를 달성하고 보상을 받으세요."
+    },
+    {
+      "Key": "walk_today_progress",
+      "Value": "오늘 걸음 {0} / 목표 {1}"
+    },
+    {
+      "Key": "walk_claim",
+      "Value": "산책 보상 받기"
+    },
+    {
+      "Key": "walk_reward_title",
+      "Value": "이번 산책 보상"
+    },
+    {
+      "Key": "walk_growth_class",
+      "Value": "직업 성장 +{0}"
+    },
+    {
+      "Key": "walk_level_up",
+      "Value": "레벨 +{0}"
+    },
+    {
+      "Key": "walk_chapter",
+      "Value": "새 지역을 향해 가는 길"
+    },
+    {
+      "Key": "walk_today_goal",
+      "Value": "오늘 목표"
+    },
+    {
+      "Key": "walk_choose_aura",
+      "Value": "장식 선택"
+    },
+    {
+      "Key": "walk_aura_earn",
+      "Value": "잠금 해제 조건을 달성하세요."
+    },
+    {
+      "Key": "walk_first_weapon",
+      "Value": "첫 무기 획득! 장비 화면에서 강화할 수 있어요."
+    },
+    {
+      "Key": "walk_no_streak",
+      "Value": "매일 연속으로 걷지 않아도 돼요. 산책 보상 횟수는 계속 이어집니다."
+    },
+    {
+      "Key": "walk_health_sync",
+      "Value": "운동 데이터가 동기화되면 실제 걸음 수로 보상을 받을 수 있어요."
+    },
+    {
+      "Key": "walk_receipt_title",
+      "Value": "운동이 성장으로 바뀌는 순간"
+    },
+    {
+      "Key": "dodge",
+      "Value": "회피"
+    },
+    {
+      "Key": "dodge_cooldown",
+      "Value": "회피 대기 {0}초"
+    },
+    {
+      "Key": "dodge_ready",
+      "Value": "회피 자세!"
+    },
+    {
+      "Key": "dodge_success",
+      "Value": "회피 성공!"
+    },
+    {
+      "Key": "attack_warning",
+      "Value": "공격이 다가옵니다 · 지금 회피!"
+    },
+    {
+      "Key": "dodge_swipe_hint",
+      "Value": "손가락을 움직여 영웅을 조작 · 짧게 튕기면 대시"
+    },
+    {
+      "Key": "move_hint",
+      "Value": "손가락을 움직여 영웅을 조작 · 짧게 튕기면 대시"
+    },
+    {
+      "Key": "chase_hint",
+      "Value": "적이 멀리 있습니다 · 화면을 터치해 따라가세요"
+    }
+  ]
+}

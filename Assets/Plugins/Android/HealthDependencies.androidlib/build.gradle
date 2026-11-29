@@ -1,0 +1,11 @@
+apply plugin: 'com.android.library'
+android {
+    namespace 'com.fitquest.health.dependencies'
+    compileSdk 36
+    defaultConfig { minSdk 26 }
+}
+dependencies {
+    api 'androidx.health.connect:connect-client:1.1.0'
+    api 'androidx.activity:activity-ktx:1.9.3'
+    api 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0'
+}

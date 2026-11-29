@@ -1,0 +1,5 @@
+/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/.utmp/Debug/2p2b3335/arm64-v8a/CMakeFiles/edit_cache.dir
+/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/.utmp/Debug/2p2b3335/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/.utmp/Debug/2p2b3335/arm64-v8a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/.utmp/Debug/2p2b3335/arm64-v8a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/.utmp/Debug/2p2b3335/arm64-v8a/FramePacing/CMakeFiles/rebuild_cache.dir

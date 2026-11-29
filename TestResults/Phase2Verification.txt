@@ -1,0 +1,24 @@
+Phase 2 검증 요약 — 2026-11-22 (Asia/Tokyo)
+
+자동 검증:
+- Unity EditMode: 38/38 Passed (EditMode-Phase2.xml)
+- Unity PlayMode: 4/4 Passed (PlayMode-Phase2.xml)
+- Android Kotlin Release AAR: BUILD SUCCESSFUL
+- iOS 15 대상 clang SDK 문법 검사(-Werror): exit 0
+- 네이티브 합성 테스트: 수면 5개 + 오류 분류 5개 = 10개 Passed
+- Xcode iPhone Debug 전체 빌드: BUILD SUCCEEDED (IOSDeviceBuild.log)
+- codesign --verify --deep --strict: exit 0
+- 내보낸 iOS 네이티브 소스와 Assets 원본 일치
+
+기기 작업:
+- 최신 개발 빌드 com.fitquest.rpg를 연결된 iPhone 15에 업데이트 설치·실행 성공.
+- 사용자 확인: 추가 읽기 권한 허용 후 추가 항목 표시됨.
+- 이후 사용자 보고: 건강 데이터를 동기화하지 못했습니다 메시지 표시.
+- HKErrorNoData를 전체 실패로 처리하는 코드 결함 수정, 오류 분류 회귀 테스트 추가.
+- 수정본 빌드·서명·재설치·실행 성공. 해당 오류 해소 여부는 사용자 재확인 대기.
+- 실제 건강 숫자·파일은 읽거나 수집하지 않음.
+
+남은 검증:
+- 수정본에서 오류 해소, 실제 기록 반복 조회·재실행 중복 보상, 권한 철회 후 화면·전투.
+- Android 실제 건강 연동: 사용자가 우선 iPhone만 진행하도록 지정해 미실행.
+- 실제 기기 날짜 경계·지연 데이터·장시간 실행.

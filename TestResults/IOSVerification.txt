@@ -1,0 +1,33 @@
+2026-11-21 iOS 검증 기록
+
+환경: Unity 6000.6.9f1, Xcode 26.6
+
+실제로 실행한 검증:
+- EditMode 33/33 통과(이번 iOS 도구 추가 후 재실행).
+- ARM64 iOS Simulator Unity Xcode 내보내기 및 xcodebuild 성공.
+- iPhone 17 Pro / iOS 26.5 Simulator 설치·실행, 한국어 첫 화면과 자동 전투 확인.
+- ARM64 iPhone Unity Xcode 내보내기 및 개발 서명 xcodebuild 성공.
+- 개발 서명 검증과 HealthKit entitlement 확인 성공.
+- 연결된 iPhone 15 / iOS 26.6에 업데이트 설치 성공. 앱 데이터 삭제 없음.
+
+사용자 확인:
+- iPhone에서 건강 읽기 권한을 허용했고 활동 데이터가 표시된다고 답변함.
+- 실제 건강 원본, 걸음 수 숫자, iPhone 저장 파일을 수집하지 않음.
+
+검출한 오류 및 조치:
+- 첫 자동 iPhone 실행은 잠금 상태로 iOS가 거부함. 이후 사용자에게 잠금 해제와 직접 실행을 안내함.
+- 최초 시뮬레이터 빌드는 서명을 생략하여 HealthKit entitlement가 누락됨.
+- HealthKit 권한 요청 로그에서 Missing com.apple.developer.healthkit entitlement를 확인함.
+- 임시(ad hoc) 서명으로 변경해 재빌드 성공. Mach-O __entitlements 안의 HealthKit=true 확인.
+- Tools/Verify-iOS-Simulator.py를 빌드 후 검사로 추가함.
+
+미완료 검증:
+- 수정된 시뮬레이터의 시스템 건강 권한 창 재승인/조회 흐름은 직접 재확인하지 못함.
+- 실기기에서 권한 철회, 지연 데이터, 자정/시간대 변경, 강제 종료 후 같은 실제 건강 기록 재조회 검증은 남아 있음.
+- 실기기 장시간 발열·배터리·성능 및 TestFlight/App Store 배포는 수행하지 않음.
+
+결과 파일:
+- IOSSimulatorExport.txt, IOSDeviceExport.txt
+- IOSSimulatorBuild.log, IOSDeviceBuild.log
+- IOS-FirstLaunch.png, IOS-Current.png
+- IOSSimulatorHealth.log는 수정 전 entitlement 오류 기록임.

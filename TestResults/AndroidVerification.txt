@@ -1,0 +1,10 @@
+2026-11-21 Android 검증
+APK: Builds/Android/FitQuest-Simulation.apk
+SHA256: 2550df7fc0da6e485bd0038d06249edb83df9f22bb43970235a005e6108820fb
+환경: Pixel_9_SDK36, ARM64, Android API 36, Emulator 35.4.9, swiftshader_indirect
+전체 IL2CPP APK 빌드 및 설치 성공
+한국어 UI, 자동 전투, 활동 탭, 가상 걸음 +1,000 및 동기화 버튼 확인
+강제 종료/재실행 후 저장 v3, 운동 경험치 100, 성장 포인트 1, 지급 걸음 1,000 유지
+검사한 런타임 예외 행 수: 0
+제한: 호스트 GPU 모드에서는 ES 3.1 초기화 실패로 앱 종료. SwiftShader에서 정상 표시. 후처리 셰이더 비지원 경고 있음. 소프트웨어 렌더러 결과로 실제 기기 성능을 판단하지 않음.
+실제 Health Connect/HealthKit 데이터·iOS 앱·스토어용 서명/AAB·장기 발열은 미검증.

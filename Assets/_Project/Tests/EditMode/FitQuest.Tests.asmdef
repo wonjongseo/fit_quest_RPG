@@ -1,0 +1,1 @@
+{"name": "FitQuest.Tests", "references": ["FitQuest.Runtime"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"]}

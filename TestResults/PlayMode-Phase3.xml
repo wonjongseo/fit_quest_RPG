@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="5" result="Passed" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.1424716">
+  <test-suite type="TestSuite" id="1013" name="FitQuestRPG" fullname="FitQuestRPG" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.142472" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1020" name="FitQuest.PlayModeTests.dll" fullname="/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/Library/ScriptAssemblies/FitQuest.PlayModeTests.dll" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.136374" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="35725" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1021" name="FitQuest" fullname="FitQuest" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.135565" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1022" name="Tests" fullname="FitQuest.Tests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.134984" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1014" name="PrototypeTests" fullname="FitQuest.Tests.PrototypeTests" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:50Z" duration="6.133831" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1017" name="BackgroundFocusDoesNotResumeUntilPauseEnds" fullname="FitQuest.Tests.PrototypeTests.BackgroundFocusDoesNotResumeUntilPauseEnds" methodname="BackgroundFocusDoesNotResumeUntilPauseEnds" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" seed="1246430585" result="Passed" start-time="2026-11-22 00:40:43Z" end-time="2026-11-22 00:40:44Z" duration="0.848560" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="BootstrapBattleButtonsAndReloadWork" fullname="FitQuest.Tests.PrototypeTests.BootstrapBattleButtonsAndReloadWork" methodname="BootstrapBattleButtonsAndReloadWork" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" seed="1553368880" result="Passed" start-time="2026-11-22 00:40:44Z" end-time="2026-11-22 00:40:48Z" duration="3.838678" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="CorruptSaveShowsRecoveryScreenWithoutOverwritingFiles" fullname="FitQuest.Tests.PrototypeTests.CorruptSaveShowsRecoveryScreenWithoutOverwritingFiles" methodname="CorruptSaveShowsRecoveryScreenWithoutOverwritingFiles" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" seed="1788400204" result="Passed" start-time="2026-11-22 00:40:48Z" end-time="2026-11-22 00:40:48Z" duration="0.225013" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[InvalidDataException: 저장 파일과 백업을 복구하지 못했습니다. 기존 파일은 보존됩니다.
+FitQuest.JsonSaveService.Load () (at Assets/_Project/Scripts/Save/JsonSaveService.cs:24)
+FitQuest.GameController.OnEnable () (at Assets/_Project/Scripts/Core/GameController.cs:34)
+UnityEngine.Debug:LogException(Exception)
+FitQuest.GameController:OnEnable() (at Assets/_Project/Scripts/Core/GameController.cs:35)
+
+InvalidDataException: 저장 파일과 백업을 복구하지 못했습니다. 기존 파일은 보존됩니다.
+FitQuest.JsonSaveService.Load () (at Assets/_Project/Scripts/Save/JsonSaveService.cs:24)
+FitQuest.GameController.OnEnable () (at Assets/_Project/Scripts/Core/GameController.cs:34)
+UnityEngine.Debug:LogException(Exception)
+FitQuest.GameController:OnEnable() (at Assets/_Project/Scripts/Core/GameController.cs:35)
+
+]]></output>
+            </test-case>
+            <test-case id="1018" name="OpenInventoryRefreshesWhenBossLootArrives" fullname="FitQuest.Tests.PrototypeTests.OpenInventoryRefreshesWhenBossLootArrives" methodname="OpenInventoryRefreshesWhenBossLootArrives" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" seed="532157822" result="Passed" start-time="2026-11-22 00:40:48Z" end-time="2026-11-22 00:40:49Z" duration="0.381038" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="PhaseThreeButtonsUpgradeAndRestoreProgress" fullname="FitQuest.Tests.PrototypeTests.PhaseThreeButtonsUpgradeAndRestoreProgress" methodname="PhaseThreeButtonsUpgradeAndRestoreProgress" classname="FitQuest.Tests.PrototypeTests" runstate="Runnable" seed="729738365" result="Passed" start-time="2026-11-22 00:40:49Z" end-time="2026-11-22 00:40:50Z" duration="0.829187" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/jongseowon/Library/Application Support/FitQuest/FitQuestRPG/TestResults.xml
+Saving results to: /Users/jongseowon/Library/Application Support/FitQuest/FitQuestRPG/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

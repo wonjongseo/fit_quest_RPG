@@ -1,0 +1,864 @@
+{
+  "Entries": [
+    {
+      "Key": "Battle",
+      "Value": "Battle"
+    },
+    {
+      "Key": "Character",
+      "Value": "Character"
+    },
+    {
+      "Key": "Activity",
+      "Value": "Activity"
+    },
+    {
+      "Key": "Quest",
+      "Value": "Quest"
+    },
+    {
+      "Key": "Shop",
+      "Value": "Shop"
+    },
+    {
+      "Key": "SET",
+      "Value": "Settings"
+    },
+    {
+      "Key": "SYNC",
+      "Value": "Sync"
+    },
+    {
+      "Key": "MOCK +1,000 STEPS",
+      "Value": "Mock +1,000 steps"
+    },
+    {
+      "Key": "header",
+      "Value": "FITQUEST · LV {0}\nGold {1:N0}   Gems {2:N0}"
+    },
+    {
+      "Key": "summary",
+      "Value": "Stage {0} · {1}/{2} {3}\nToday: {4:N0} steps\nActivity XP: {5:N0}"
+    },
+    {
+      "Key": "boss",
+      "Value": "BOSS"
+    },
+    {
+      "Key": "slime",
+      "Value": "Forest Slime"
+    },
+    {
+      "Key": "guardian",
+      "Value": "Forest Guardian"
+    },
+    {
+      "Key": "battle_detail",
+      "Value": "Auto battle · {0}\nHero HP {1}/{2}   Enemy HP {3}/{4}\n{5}"
+    },
+    {
+      "Key": "character_detail",
+      "Value": "Level {0} · XP {1}/{2}\nHP {3}/{4}  ATK {5}  DEF {6}\nAGI {7:F1}  CRIT {8:P0}  Stamina {9}\nGrowth points {10}"
+    },
+    {
+      "Key": "activity_detail",
+      "Value": "Activity · {0}\nToday: {1:N0} steps · Activity XP: {2:N0}\n{3}"
+    },
+    {
+      "Key": "mock",
+      "Value": "Simulation · mock data"
+    },
+    {
+      "Key": "unavailable",
+      "Value": "Health data not connected"
+    },
+    {
+      "Key": "quest_detail",
+      "Value": "Quests\nComing in Phase 3"
+    },
+    {
+      "Key": "shop_detail",
+      "Value": "Shop\nComing in Phase 4"
+    },
+    {
+      "Key": "hero",
+      "Value": "Hero"
+    },
+    {
+      "Key": "enemy",
+      "Value": "Enemy"
+    },
+    {
+      "Key": "critical",
+      "Value": "CRIT"
+    },
+    {
+      "Key": "synced",
+      "Value": "Synced · +{0} XP"
+    },
+    {
+      "Key": "health_unavailable",
+      "Value": "Health data is unavailable on this device"
+    },
+    {
+      "Key": "save_error",
+      "Value": "Could not save. Check free storage."
+    },
+    {
+      "Key": "sync_error",
+      "Value": "Could not sync health data"
+    },
+    {
+      "Key": "load_error",
+      "Value": "Could not load saved data"
+    },
+    {
+      "Key": "balance_error",
+      "Value": "Could not load game settings"
+    },
+    {
+      "Key": "language",
+      "Value": "Language"
+    },
+    {
+      "Key": "close",
+      "Value": "Close"
+    },
+    {
+      "Key": "sound",
+      "Value": "Sound: {0}"
+    },
+    {
+      "Key": "on",
+      "Value": "On"
+    },
+    {
+      "Key": "off",
+      "Value": "Off"
+    },
+    {
+      "Key": "settings_note",
+      "Value": "Language and settings are saved on this device."
+    },
+    {
+      "Key": "journey_subtitle",
+      "Value": "Every step, a new adventure"
+    },
+    {
+      "Key": "chapter",
+      "Value": "CHAPTER 01 · DAWNWOOD"
+    },
+    {
+      "Key": "forest_title",
+      "Value": "Dawnwood  {0}"
+    },
+    {
+      "Key": "auto_label",
+      "Value": "AUTO"
+    },
+    {
+      "Key": "encounter",
+      "Value": "{0} / {1}   ·   {2}"
+    },
+    {
+      "Key": "forest_enemy",
+      "Value": "A woodland encounter"
+    },
+    {
+      "Key": "today_steps",
+      "Value": "TODAY’S STEPS"
+    },
+    {
+      "Key": "steps_value",
+      "Value": "{0:N0} steps"
+    },
+    {
+      "Key": "step_goal",
+      "Value": "Daily goal {0:N0} steps · Go at your own pace"
+    },
+    {
+      "Key": "growth_small",
+      "Value": "Growth points\n{0:N0} P"
+    },
+    {
+      "Key": "grow_now",
+      "Value": "Grow your hero"
+    },
+    {
+      "Key": "activity_view",
+      "Value": "View activity"
+    },
+    {
+      "Key": "equipment",
+      "Value": "Gear"
+    },
+    {
+      "Key": "traveler_level",
+      "Value": "Traveler · Lv {0}"
+    },
+    {
+      "Key": "stat_summary",
+      "Value": "Attack  {0}\nMax HP  {1}\nDefense  {2}"
+    },
+    {
+      "Key": "forge_title",
+      "Value": "Gold upgrades"
+    },
+    {
+      "Key": "growth_title",
+      "Value": "Growth earned by walking"
+    },
+    {
+      "Key": "growth_available",
+      "Value": "Available: {0:N0} P · Earned through activity"
+    },
+    {
+      "Key": "gold_available",
+      "Value": "Gold available: {0:N0}"
+    },
+    {
+      "Key": "attack_upgrade",
+      "Value": "Upgrade attack\nCost {0:N0}"
+    },
+    {
+      "Key": "health_upgrade",
+      "Value": "Upgrade health\nCost {0:N0}"
+    },
+    {
+      "Key": "growth_tip",
+      "Value": "Activity points build permanent strength.\nYou can still enjoy battles on rest days."
+    },
+    {
+      "Key": "recent_steps",
+      "Value": "Recent steps"
+    },
+    {
+      "Key": "no_history",
+      "Value": "No records yet. Your adventure starts here."
+    },
+    {
+      "Key": "reward_history",
+      "Value": "Reward journal"
+    },
+    {
+      "Key": "source_exercise",
+      "Value": "Activity"
+    },
+    {
+      "Key": "source_boss",
+      "Value": "Boss"
+    },
+    {
+      "Key": "source_quest",
+      "Value": "Quest"
+    },
+    {
+      "Key": "source_offline",
+      "Value": "Offline"
+    },
+    {
+      "Key": "reward_line",
+      "Value": "Gold {0} · XP {1} · Growth {2} P"
+    },
+    {
+      "Key": "quest_intro",
+      "Value": "Complete small goals and collect rewards.\nDaily goals reset each day."
+    },
+    {
+      "Key": "quest_walk",
+      "Value": "A gentle walk"
+    },
+    {
+      "Key": "quest_journey",
+      "Value": "Today’s journey"
+    },
+    {
+      "Key": "quest_hunt",
+      "Value": "Forest defender"
+    },
+    {
+      "Key": "quest_progress",
+      "Value": "Progress {0:N0} / {1:N0}"
+    },
+    {
+      "Key": "claimed",
+      "Value": "Claimed"
+    },
+    {
+      "Key": "claim_gold",
+      "Value": "Claim {0} gold"
+    },
+    {
+      "Key": "claim_growth",
+      "Value": "Claim 2 growth points"
+    },
+    {
+      "Key": "claim",
+      "Value": "Collect reward"
+    },
+    {
+      "Key": "offline_title",
+      "Value": "While you were away"
+    },
+    {
+      "Key": "offline_detail",
+      "Value": "{0:N0} gold ready\nAccumulates for up to {1} hours."
+    },
+    {
+      "Key": "equipment_intro",
+      "Value": "Defeat bosses to find gear.\nWeapons raise attack; armor raises health."
+    },
+    {
+      "Key": "empty_equipment",
+      "Value": "Your first boss guards a piece of gear.\nComplete a stage to earn it."
+    },
+    {
+      "Key": "weapon",
+      "Value": "Traveler’s sword"
+    },
+    {
+      "Key": "armor",
+      "Value": "Woodland cloak"
+    },
+    {
+      "Key": "tier",
+      "Value": "Tier {0}"
+    },
+    {
+      "Key": "equipment_attack",
+      "Value": "Attack +{0}"
+    },
+    {
+      "Key": "equipment_health",
+      "Value": "Max HP +{0}"
+    },
+    {
+      "Key": "equip",
+      "Value": "Equip"
+    },
+    {
+      "Key": "equipped",
+      "Value": "Equipped"
+    },
+    {
+      "Key": "upgrade_done",
+      "Value": "You grew stronger!"
+    },
+    {
+      "Key": "not_enough",
+      "Value": "Not enough currency"
+    },
+    {
+      "Key": "quest_claimed",
+      "Value": "Quest reward collected"
+    },
+    {
+      "Key": "quest_not_ready",
+      "Value": "The goal is not complete yet"
+    },
+    {
+      "Key": "offline_claimed",
+      "Value": "Offline reward: +{0:N0} gold"
+    },
+    {
+      "Key": "earned_exercise",
+      "Value": "Your steps made you stronger · +{0} XP"
+    },
+    {
+      "Key": "stage_clear",
+      "Value": "Stage {0} cleared · Gear reward"
+    },
+    {
+      "Key": "level_up",
+      "Value": "Level {0} reached!"
+    },
+    {
+      "Key": "connect_health",
+      "Value": "Connect health data"
+    },
+    {
+      "Key": "syncing",
+      "Value": "Checking your activity…"
+    },
+    {
+      "Key": "health_ready",
+      "Value": "Health data connected"
+    },
+    {
+      "Key": "health_empty",
+      "Value": "No readable step records yet"
+    },
+    {
+      "Key": "health_denied",
+      "Value": "Step-reading permission is required"
+    },
+    {
+      "Key": "health_not_connected",
+      "Value": "Connect health data to sync steps automatically"
+    },
+    {
+      "Key": "health_error",
+      "Value": "Could not read activity. Please try again."
+    },
+    {
+      "Key": "welcome_title",
+      "Value": "Let your steps become an adventure"
+    },
+    {
+      "Key": "welcome_body",
+      "Value": "Come back from a walk to a stronger hero.\n\nEarn growth points through walking, and gold and gear through battles.\n\nRest days are welcome, too."
+    },
+    {
+      "Key": "start_later",
+      "Value": "Maybe later"
+    },
+    {
+      "Key": "agree_connect",
+      "Value": "Continue to permissions"
+    },
+    {
+      "Key": "health_explanation",
+      "Value": "Reads steps, distance, exercise duration, active calories and sleep duration. Steps grant XP and growth; other metrics are displayed in Activity.\n\nOnly the last 7 days are queried. Records are never modified or sent to servers or advertisers. Partial permission is supported. Unavailable metrics show —."
+    },
+    {
+      "Key": "privacy",
+      "Value": "Data & privacy"
+    },
+    {
+      "Key": "privacy_body",
+      "Value": "Daily step reward thresholds and reward records are stored on this device. Other health metrics are displayed in memory and are not saved to disk.\n\nHealth data is never used for ad targeting or sent to external servers. Revoke access in Apple Health or Health Connect.\n\nDeleting app data removes progress. This is not a medical service."
+    },
+    {
+      "Key": "simulation_label",
+      "Value": "PLAYTEST · SIMULATED ACTIVITY"
+    },
+    {
+      "Key": "boss_warning",
+      "Value": "Heavy attack incoming!"
+    },
+    {
+      "Key": "journey_title",
+      "Value": "Journey milestones"
+    },
+    {
+      "Key": "journey_stage",
+      "Value": "First clear · Stage {0}"
+    },
+    {
+      "Key": "journey_next",
+      "Value": "NEXT · Clear stage {0}"
+    },
+    {
+      "Key": "journey_ready",
+      "Value": "MILESTONE READY · Open Quests"
+    },
+    {
+      "Key": "journey_complete",
+      "Value": "FOREST PIONEER · All milestones cleared"
+    },
+    {
+      "Key": "journey_claimed",
+      "Value": "First-clear reward claimed."
+    },
+    {
+      "Key": "journey_locked",
+      "Value": "Clear stage {0} to claim"
+    },
+    {
+      "Key": "source_journey",
+      "Value": "Journey milestone"
+    },
+    {
+      "Key": "recovering",
+      "Value": "Recovering · {0}s"
+    },
+    {
+      "Key": "defeat_tip",
+      "Value": "Resting before retry. Try upgrades or better equipment."
+    },
+    {
+      "Key": "save_warning",
+      "Value": "Save failed · Check storage before closing the app."
+    },
+    {
+      "Key": "load_blocked",
+      "Value": "Unable to load your progress"
+    },
+    {
+      "Key": "load_blocked_body",
+      "Value": "Your save files have been preserved. Check storage and retry. If this continues, back up your save files and contact support."
+    },
+    {
+      "Key": "retry_load",
+      "Value": "Retry loading"
+    },
+    {
+      "Key": "distance_value",
+      "Value": "Distance  {0:F2} km"
+    },
+    {
+      "Key": "exercise_value",
+      "Value": "Exercise  {0:F0} min"
+    },
+    {
+      "Key": "calories_value",
+      "Value": "Active calories  {0:F0} kcal"
+    },
+    {
+      "Key": "sleep_value",
+      "Value": "Sleep  {0:F1} h"
+    },
+    {
+      "Key": "distance_missing",
+      "Value": "Distance  —"
+    },
+    {
+      "Key": "exercise_missing",
+      "Value": "Exercise  —"
+    },
+    {
+      "Key": "calories_missing",
+      "Value": "Active calories  —"
+    },
+    {
+      "Key": "sleep_missing",
+      "Value": "Sleep  —"
+    },
+    {
+      "Key": "job_adventurer",
+      "Value": "Adventurer"
+    },
+    {
+      "Key": "job_warrior",
+      "Value": "Warrior"
+    },
+    {
+      "Key": "job_ranger",
+      "Value": "Ranger"
+    },
+    {
+      "Key": "job_guardian",
+      "Value": "Guardian"
+    },
+    {
+      "Key": "job_desc_warrior",
+      "Value": "Attack bonus · Power strike"
+    },
+    {
+      "Key": "job_desc_ranger",
+      "Value": "Faster attacks · Volley"
+    },
+    {
+      "Key": "job_desc_guardian",
+      "Value": "Defense bonus · Healing strike"
+    },
+    {
+      "Key": "job_status",
+      "Value": "Class: {0} · Unlock Lv.{1}"
+    },
+    {
+      "Key": "job_select",
+      "Value": "Choose"
+    },
+    {
+      "Key": "job_changed",
+      "Value": "Class changed."
+    },
+    {
+      "Key": "skill_adventurer",
+      "Value": "Choose a class"
+    },
+    {
+      "Key": "skill_warrior",
+      "Value": "Power strike"
+    },
+    {
+      "Key": "skill_ranger",
+      "Value": "Volley"
+    },
+    {
+      "Key": "skill_guardian",
+      "Value": "Healing strike"
+    },
+    {
+      "Key": "skill_status",
+      "Value": "{0} · Skill Lv.{1}"
+    },
+    {
+      "Key": "skill_cooldown",
+      "Value": "Auto-cast · Ready in {0:F1}s"
+    },
+    {
+      "Key": "skill_auto_on",
+      "Value": "Auto skill ON"
+    },
+    {
+      "Key": "skill_auto_off",
+      "Value": "Auto skill OFF"
+    },
+    {
+      "Key": "skill_upgrade",
+      "Value": "Upgrade · {0} growth"
+    },
+    {
+      "Key": "skill_used",
+      "Value": "{0} activated!"
+    },
+    {
+      "Key": "region_forest",
+      "Value": "First Forest"
+    },
+    {
+      "Key": "region_ruins",
+      "Value": "Dusk Ruins"
+    },
+    {
+      "Key": "region_frost",
+      "Value": "Frost Canyon"
+    },
+    {
+      "Key": "region_volcano",
+      "Value": "Ember Mountains"
+    },
+    {
+      "Key": "region_stage",
+      "Value": "{0} · {1}"
+    },
+    {
+      "Key": "region_progress",
+      "Value": "{0} · Stage {1}+ · {2}"
+    },
+    {
+      "Key": "region_open",
+      "Value": "Open"
+    },
+    {
+      "Key": "region_locked",
+      "Value": "Locked"
+    },
+    {
+      "Key": "inventory_count",
+      "Value": "Inventory · {0} items"
+    },
+    {
+      "Key": "enhance_cost",
+      "Value": "Enhance\n{0} gold"
+    },
+    {
+      "Key": "enhance_max",
+      "Value": "MAX"
+    },
+    {
+      "Key": "monster_forest",
+      "Value": "Forest Slime"
+    },
+    {
+      "Key": "monster_forest_boss",
+      "Value": "Forest Guardian"
+    },
+    {
+      "Key": "monster_ruins",
+      "Value": "Ruin Slime"
+    },
+    {
+      "Key": "monster_ruins_boss",
+      "Value": "Ruin Sentinel"
+    },
+    {
+      "Key": "monster_frost",
+      "Value": "Frost Slime"
+    },
+    {
+      "Key": "monster_frost_boss",
+      "Value": "Frost Giant"
+    },
+    {
+      "Key": "monster_volcano",
+      "Value": "Ember Slime"
+    },
+    {
+      "Key": "monster_volcano_boss",
+      "Value": "Ember Lord"
+    },
+    {
+      "Key": "walk_journey",
+      "Value": "Your first seven walks"
+    },
+    {
+      "Key": "walk_intro",
+      "Value": "Take your time. Today’s walk grows your hero and unlocks a little reward."
+    },
+    {
+      "Key": "walk_goal",
+      "Value": "Today’s goal · {0:N0} steps"
+    },
+    {
+      "Key": "walk_progress",
+      "Value": "{0:N0} / {1:N0} steps"
+    },
+    {
+      "Key": "walk_button",
+      "Value": "Claim today’s walk reward"
+    },
+    {
+      "Key": "walk_reward",
+      "Value": "Walk {0} · {1} gold · {2} growth"
+    },
+    {
+      "Key": "walk_count",
+      "Value": "{0} / 7 walks"
+    },
+    {
+      "Key": "walk_received",
+      "Value": "Today’s walk reward is yours!"
+    },
+    {
+      "Key": "walk_goal_label",
+      "Value": "Choose your goal"
+    },
+    {
+      "Key": "walk_aura_label",
+      "Value": "Adventurer’s aura"
+    },
+    {
+      "Key": "aura_none",
+      "Value": "None"
+    },
+    {
+      "Key": "aura_lantern",
+      "Value": "Firefly lantern"
+    },
+    {
+      "Key": "aura_dawn",
+      "Value": "Dawnlight"
+    },
+    {
+      "Key": "aura_locked",
+      "Value": "Unlock this aura after {0} walks"
+    },
+    {
+      "Key": "activity_receipt",
+      "Value": "Walk power! +{0} XP\n+{1} growth\n{2}"
+    },
+    {
+      "Key": "receipt_level",
+      "Value": "Level +{0}"
+    },
+    {
+      "Key": "receipt_stats",
+      "Value": "Attack +{0} · Max HP +{1}"
+    },
+    {
+      "Key": "chapter_next",
+      "Value": "{0} bosses to the next chapter"
+    },
+    {
+      "Key": "chapter_ready",
+      "Value": "A new region is open!"
+    },
+    {
+      "Key": "walk_goal_500",
+      "Value": "Gentle · 500"
+    },
+    {
+      "Key": "walk_goal_1000",
+      "Value": "Steady · 1,000"
+    },
+    {
+      "Key": "walk_goal_2000",
+      "Value": "Challenge · 2,000"
+    },
+    {
+      "Key": "walk_first_title",
+      "Value": "First walk"
+    },
+    {
+      "Key": "walk_first_body",
+      "Value": "It’s okay to rest. Reach your chosen goal on the days you walk."
+    },
+    {
+      "Key": "walk_today_progress",
+      "Value": "Today {0} steps / Goal {1}"
+    },
+    {
+      "Key": "walk_claim",
+      "Value": "Claim walk reward"
+    },
+    {
+      "Key": "walk_reward_title",
+      "Value": "Walk reward"
+    },
+    {
+      "Key": "walk_growth_class",
+      "Value": "Class growth +{0}"
+    },
+    {
+      "Key": "walk_level_up",
+      "Value": "Level +{0}"
+    },
+    {
+      "Key": "walk_chapter",
+      "Value": "Your path to the next region"
+    },
+    {
+      "Key": "walk_today_goal",
+      "Value": "Today’s goal"
+    },
+    {
+      "Key": "walk_choose_aura",
+      "Value": "Choose an aura"
+    },
+    {
+      "Key": "walk_aura_earn",
+      "Value": "Reach the unlock goal to earn this."
+    },
+    {
+      "Key": "walk_first_weapon",
+      "Value": "First weapon earned! Enhance it in Equipment."
+    },
+    {
+      "Key": "walk_no_streak",
+      "Value": "No streak to maintain. Your completed walks keep counting."
+    },
+    {
+      "Key": "walk_health_sync",
+      "Value": "Sync activity data to claim rewards for real steps."
+    },
+    {
+      "Key": "walk_receipt_title",
+      "Value": "See your walk become growth"
+    },
+    {
+      "Key": "dodge",
+      "Value": "DODGE"
+    },
+    {
+      "Key": "dodge_cooldown",
+      "Value": "Dodge · {0}s"
+    },
+    {
+      "Key": "dodge_ready",
+      "Value": "Dodge!"
+    },
+    {
+      "Key": "dodge_success",
+      "Value": "Perfect dodge!"
+    },
+    {
+      "Key": "attack_warning",
+      "Value": "Incoming attack · dodge now!"
+    },
+    {
+      "Key": "dodge_swipe_hint",
+      "Value": "Drag to move · flick briefly to dash"
+    },
+    {
+      "Key": "move_hint",
+      "Value": "Drag to move · flick briefly to dash"
+    },
+    {
+      "Key": "chase_hint",
+      "Value": "Enemy is out of reach · tap and follow"
+    }
+  ]
+}

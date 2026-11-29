@@ -1,0 +1,873 @@
+--------- beginning of main
+11-21 11:02:02.377   453   453 D AndroidRuntime: >>>>>> START com.android.internal.os.ZygoteInit uid 0 <<<<<<
+11-21 11:02:02.385   453   453 I AndroidRuntime: Using default boot image
+11-21 11:02:02.385   453   453 I AndroidRuntime: Leaving lock profiling enabled
+11-21 11:02:07.296   948   948 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+11-21 11:02:41.804  2491  2491 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-21 11:02:41.896  2491  2491 I AndroidRuntime: Using default boot image
+11-21 11:02:41.896  2491  2491 I AndroidRuntime: Leaving lock profiling enabled
+11-21 11:02:42.672  2491  2491 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+11-21 11:02:43.546  2491  2491 I AndroidRuntime: VM exiting with result code 0.
+11-21 11:02:45.649  2741  2741 V Unity   : Context Type: ActivityOrService
+11-21 11:02:45.651  2741  2741 D Unity   : CommandLine:  
+11-21 11:02:45.779  2741  2741 I Unity   : onResume
+11-21 11:02:45.779  2741  2741 I Unity   : resumeUnity
+11-21 11:02:46.159  2741  2801 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+11-21 11:02:46.159  2741  2801 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+11-21 11:02:46.159  2741  2801 D Unity   : [UnityMemory] Configuration Parameters - Can be set up in boot.config
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-audio-worker=65536"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-preload-manager=262144"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-remapper-allocator-initial-capacity=32768"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-cloud-worker=32768"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-gfx=262144"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-allocator-temp-initial-block-size-main=262144"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-background-worker=32768"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-job-worker=262144"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-bucket-allocator-granularity=16"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-bucket-allocator-bucket-count=8"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-bucket-allocator-block-size=4194304"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-bucket-allocator-block-count=1"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-main-allocator-block-size=16777216"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-thread-allocator-block-size=16777216"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-main-allocator-mimalloc-enabled=1"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-gfx-main-allocator-block-size=16777216"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-gfx-thread-allocator-block-size=16777216"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-cache-allocator-block-size=4194304"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-typetree-allocator-block-size=2097152"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-bucket-allocator-granularity=16"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-bucket-allocator-block-count=1"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-allocator-block-size=16777216"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-profiler-editor-allocator-block-size=1048576"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-temp-allocator-size-main=4194304"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-job-temp-allocator-block-size=2097152"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-job-temp-allocator-block-size-background=1048576"
+11-21 11:02:46.159  2741  2801 D Unity   :     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+11-21 11:02:46.233  2741  2801 D Unity   : Enabling Unity systrace
+11-21 11:02:46.233  2741  2801 D Unity   : Starting Unity systrace
+11-21 11:02:46.264  2741  2741 I Unity   : windowFocusChanged: true
+11-21 11:02:46.415  2741  2801 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: -2, quality: -1
+11-21 11:02:46.636  2741  2801 D Unity   : [VFS] Mount /data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk
+11-21 11:02:46.835  2741  2801 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/lib/arm64, /data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+11-21 11:02:46.910  2741  2801 I Unity   : SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 4, Memory = 1974mb
+11-21 11:02:46.910  2741  2801 I Unity   : SystemInfo ARM big.LITTLE configuration: 4 big (mask: 0xf), 0 little (mask: 0x0)
+11-21 11:02:46.910  2741  2801 I Unity   : ApplicationInfo 'com.fitquest.rpg.simulation', Version '1.0', Min API Level '26', Target API Level '36'
+11-21 11:02:46.910  2741  2801 I Unity   : Built from '6000.6/staging' branch, Version '6000.6.9f1 (8c45277fb9c5)', Build type 'Development', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+11-21 11:02:46.910  2741  2801 I Unity   : Device Model 'Google sdk_gphone64_arm64', OS 'Android OS 16 (API 36)'
+11-21 11:02:46.920  2741  2801 D Unity   : Determine if il2cpp resources need to be extracted:
+11-21 11:02:46.937  2741  2801 D Unity   :     il2cpp resources are up to date, not extracting
+11-21 11:02:47.408  2741  2801 D Unity   : CodeReloadManager initialized
+11-21 11:02:47.408  2741  2801 D Unity   : InitializeScriptEngine OK (0x782fb6ae80)
+11-21 11:02:47.408  2741  2801 D Unity   : [EGL] Attaching window :0xb40000775a8201a0
+11-21 11:02:47.412  2741  2801 D Unity   : Found 2 interfaces on host :
+11-21 11:02:47.412  2741  2801 D Unity   :  0) 10.0.2.15
+11-21 11:02:47.412  2741  2801 D Unity   :  1) 10.0.2.16
+11-21 11:02:47.412  2741  2801 D Unity   : 
+11-21 11:02:47.413  2741  2801 D Unity   : Player connection [504727418112]  Target information:
+11-21 11:02:47.413  2741  2801 D Unity   : 
+11-21 11:02:47.413  2741  2801 D Unity   : Player connection [504727418112]  * "[IP] 10.0.2.15 [Port] 55000 [Flags] 2 [Guid] 1388297688 [EditorId] 562175181 [Version] 1048832 [Id] AndroidPlayer(11,Google_sdk_gphone64_arm64@10.0.2.16) [Debug] 0 [PackageName] AndroidPlayer [ProjectName] FitQuest Simulation" 
+11-21 11:02:47.413  2741  2801 D Unity   : 
+11-21 11:02:47.413  2741  2801 D Unity   : Player connection [504727418112]  * "[IP] 10.0.2.16 [Port] 55000 [Flags] 2 [Guid] 1388297688 [EditorId] 562175181 [Version] 1048832 [Id] AndroidPlayer(11,Google_sdk_gphone64_arm64@10.0.2.16) [Debug] 0 [PackageName] AndroidPlayer [ProjectName] FitQuest Simulation" 
+11-21 11:02:47.413  2741  2801 D Unity   : 
+11-21 11:02:47.413  2741  2801 D Unity   : Player connection [504727418112] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+11-21 11:02:47.413  2741  2801 D Unity   : 
+11-21 11:02:47.492  2741  2801 D Unity   : Input System module state changed to: Initialized.
+11-21 11:02:47.511  2741  2801 D Unity   : [Physics::Module] Initialized fallback backend.
+11-21 11:02:47.511  2741  2801 D Unity   : [Physics::Module] Id: 0xdecafbad
+11-21 11:02:47.535  2741  2801 D Unity   : PlayerInitEngineNoGraphics OK
+11-21 11:02:47.535  2741  2801 I Unity   : Company Name: FitQuest
+11-21 11:02:47.535  2741  2801 I Unity   : Product Name: FitQuest Simulation
+11-21 11:02:47.535  2741  2801 D Unity   : AndroidGraphics::Startup window =  0xb40000775a8201a0
+11-21 11:02:47.535  2741  2801 D Unity   : [EGL] Attaching window :0xb40000775a8201a0
+11-21 11:02:47.546  2741  2801 D Unity   : GfxDevice: creating device client; kGfxThreadingModeThreaded
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: count=13
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_GOOGLE_surfaceless_query [enabled=0, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_android_surface [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+11-21 11:02:47.665  2741  2801 D Unity   : [Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+11-21 11:02:47.700  2741  2801 D Unity   : [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=0x0
+11-21 11:02:47.700  2741  2801 D Unity   : [Vulkan init] Physical Device 0xb40000777a8653a0 [0]: "SwiftShader Device (LLVM 10.0.0)" deviceType=4 vendorID=1ae0 deviceID=c0de
+11-21 11:02:47.701  2741  2801 D Unity   : Vulkan detection: 0
+11-21 11:02:47.807  2741  2801 D Unity   : [EGL] Request: ES 3.2 RGB 000 0/0
+11-21 11:02:47.807  2741  2801 D Unity   : [EGL] Checking ES 3.2 support...
+11-21 11:02:47.807  2741  2801 D Unity   : [EGL] ES3.2 not supported
+11-21 11:02:47.807  2741  2801 D Unity   : [EGL] Request: ES 3.1+AEP RGB 000 0/0
+11-21 11:02:47.807  2741  2801 D Unity   : [EGL] Checking ES 3.1 support...
+11-21 11:02:47.808  2741  2801 D Unity   : [EGL] ES 3.1 support detected
+11-21 11:02:47.808  2741  2801 D Unity   : [EGL] Found: ID[1] ES 3.1+AEP RGB 888 24/8
+11-21 11:02:47.808  2741  2801 D Unity   : GfxDevice: creating device client; kGfxThreadingModeThreaded
+11-21 11:02:47.808  2741  2801 D Unity   : [EGL] Request: ES 3.2 RGB 000 0/0
+11-21 11:02:47.810  2741  2801 D Unity   : [EGL] Request: ES 3.1+AEP RGB 000 0/0
+11-21 11:02:47.810  2741  2801 D Unity   : [EGL] Found: ID[1] ES 3.1+AEP RGB 888 24/8
+11-21 11:02:47.810  2741  2801 D Unity   : [EGL] Request: ES 3.0 RGBA 8888 0/0
+11-21 11:02:47.811  2741  2801 D Unity   : [EGL] Found: ID[2] ES 3.0 RGBA 8888 24/8
+11-21 11:02:47.817  2741  2801 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:02:47.914  2741  2801 D Unity   : Renderer: Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.2.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0))
+11-21 11:02:47.914  2741  2801 D Unity   : Vendor:   Google (Google Inc. (Google))
+11-21 11:02:47.914  2741  2801 D Unity   : Version:  OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))
+11-21 11:02:47.914  2741  2801 D Unity   : GLES:     3
+11-21 11:02:47.914  2741  2801 D Unity   :  GL_EXT_debug_marker GL_EXT_robustness GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_draw_buffers_indexed GL_EXT_clip_cull_distance ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_i
+11-21 11:02:47.914  2741  2801 D Unity   : gnored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+11-21 11:02:48.021  2741  2801 D Unity   : OPENGL LOG: Creating OpenGL ES 3.1 graphics device ; Context level  <OpenGL ES 3.1> ; Context handle -897329920
+11-21 11:02:48.059  2741  2801 D Unity   : [EGL] Attaching window :0xb40000775a8201a0
+11-21 11:02:48.077  2741  2801 D Unity   : Requested framebuffer: resolution[1080x2424], rgba[8/8/8/8], depth+stencil[on], samples[1]
+11-21 11:02:48.161  2741  2801 D Unity   : Created framebuffer: resolution[1080x2424], rgba[8/8/8/8], depth+stencil[24/8], samples[0] 
+11-21 11:02:48.227  2741  2801 D Unity   : SwappyWrapper: InitSwappyWrapper() succeeded.
+11-21 11:02:48.929  2741  2801 D Unity   : [EGL] Attaching window :0xb40000775a8201a0
+11-21 11:02:48.931  2741  2801 D Unity   : Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+11-21 11:02:48.931  2741  2801 D Unity   : [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] Selected backend (deferred post-plugins).
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] Name: PhysX
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] Id: 0xf2b8ea05
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] SDK Version: 4.1.2
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] Integration Version: 1.0.0
+11-21 11:02:50.040  2741  2801 D Unity   : [Physics::Module] Threading Mode: Multi-Threaded
+11-21 11:02:51.009  2741  2801 D Unity   : PlayerInitEngineGraphics OK
+11-21 11:02:51.107  2741  2801 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: -1, quality: 2
+11-21 11:02:51.130  2741  2801 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:02:51.486  2741  2801 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: 0, quality: 2
+11-21 11:02:53.761  2741  2801 D Unity   : UnloadTime: 78.392625 ms
+11-21 11:02:54.295  2741  2801 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: 0, quality: 2
+11-21 11:02:54.434  2741  2801 D Unity   : Using Java Choreographer.
+11-21 11:02:54.519  2741  2801 D Unity   : Stopping Unity systrace
+11-21 11:02:54.556  2741  2801 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: 1, quality: 2
+11-21 11:02:55.495  2741  3226 D Unity   : Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+11-21 11:02:55.844  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/GaussianDepthOfField' is not supported or has been stripped from the build (in 'GaussianDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldGaussianPostProcessPass:.ctor(Shader)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : 
+11-21 11:02:55.844  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/GaussianDepthOfField' is not supported or has been stripped from the build (in 'GaussianDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldGaussianPostProcessPass:.ctor(Shader)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : 
+11-21 11:02:55.844  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/BokehDepthOfField' is not supported or has been stripped from the build (in 'BokehDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldBokehPostProcessPass:.ctor(Shader)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.844  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.844  2741  2801 I Unity   : 
+11-21 11:02:55.845  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/CameraMotionBlur' is not supported or has been stripped from the build (in 'MotionBlur'). PostProcessing render passes will not execute.
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.MotionBlurPostProcessPass:.ctor(Shader)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.845  2741  2801 I Unity   : 
+11-21 11:02:55.845  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/PaniniProjection' is not supported or has been stripped from the build (in 'PaniniProjection'). PostProcessing render passes will not execute.
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PaniniProjectionPostProcessPass:.ctor(Shader)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.845  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.845  2741  2801 I Unity   : 
+11-21 11:02:55.846  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.846  2741  2801 I Unity   : 
+11-21 11:02:55.846  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.846  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.846  2741  2801 I Unity   : 
+11-21 11:02:55.848  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : 
+11-21 11:02:55.848  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : 
+11-21 11:02:55.848  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : 
+11-21 11:02:55.848  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.848  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.848  2741  2801 I Unity   : 
+11-21 11:02:55.849  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.849  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.849  2741  2801 I Unity   : 
+11-21 11:02:55.851  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : 
+11-21 11:02:55.851  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : 
+11-21 11:02:55.851  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : 
+11-21 11:02:55.851  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.851  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.851  2741  2801 I Unity   : 
+11-21 11:02:55.852  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : 
+11-21 11:02:55.852  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : 
+11-21 11:02:55.852  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : 
+11-21 11:02:55.852  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.852  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.852  2741  2801 I Unity   : 
+11-21 11:02:55.855  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.855  2741  2801 I Unity   : 
+11-21 11:02:55.855  2741  2801 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:02:55.855  2741  2801 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:02:55.855  2741  2801 I Unity   : 
+11-21 11:02:56.011  2741  2801 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:02:56.027  2741  2801 D Unity   : UnloadTime: 8.132542 ms
+11-21 11:02:56.569  2741  2801 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: 1, quality: 2
+11-21 11:02:56.600  2741  2801 D Unity   : Unloading 4 unused Assets / (0 B). Loaded Objects now: 2947.
+11-21 11:02:56.600  2741  2801 D Unity   : Memory consumption went from 74.6 MB to 74.6 MB.
+11-21 11:02:56.600  2741  2801 D Unity   : Total: 26.639750 ms (FindLiveObjects: 0.176542 ms CreateObjectMapping: 0.269208 ms MarkObjects: 26.120458 ms  DeleteObjects: 0.034916 ms)
+11-21 11:02:56.600  2741  2801 D Unity   : 
+11-21 11:04:19.877  3971  3971 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+11-21 11:04:20.090  3971  3971 I AndroidRuntime: Using default boot image
+11-21 11:04:20.090  3971  3971 I AndroidRuntime: Leaving lock profiling enabled
+11-21 11:04:20.818  3971  3971 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+11-21 11:04:21.507  3971  3971 I AndroidRuntime: VM exiting with result code 0.
+11-21 11:04:22.915  4004  4004 V Unity   : Context Type: ActivityOrService
+11-21 11:04:22.915  4004  4004 D Unity   : CommandLine:  
+11-21 11:04:22.994  4004  4004 I Unity   : onResume
+11-21 11:04:22.994  4004  4004 I Unity   : resumeUnity
+11-21 11:04:23.198  4004  4026 I Unity   : MemoryManager: Using 'Dynamic Heap' Allocator.
+11-21 11:04:23.198  4004  4026 I Unity   : Mimalloc is enabled and will override the Dynamic Heap and Dual Thread (Main and MainThread) allocators.
+11-21 11:04:23.198  4004  4026 D Unity   : [UnityMemory] Configuration Parameters - Can be set up in boot.config
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-audio-worker=65536"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-preload-manager=262144"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-remapper-allocator-initial-capacity=32768"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-cloud-worker=32768"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-gfx=262144"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-allocator-temp-initial-block-size-main=262144"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-allocator-temp-initial-block-size-worker=262144"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-background-worker=32768"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-job-worker=262144"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-bucket-allocator-granularity=16"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-bucket-allocator-bucket-count=8"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-bucket-allocator-block-size=4194304"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-bucket-allocator-block-count=1"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-main-allocator-block-size=16777216"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-thread-allocator-block-size=16777216"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-main-allocator-mimalloc-enabled=1"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-gfx-main-allocator-block-size=16777216"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-gfx-thread-allocator-block-size=16777216"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-cache-allocator-block-size=4194304"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-typetree-allocator-block-size=2097152"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-bucket-allocator-granularity=16"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-bucket-allocator-bucket-count=8"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-bucket-allocator-block-size=4194304"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-bucket-allocator-block-count=1"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-allocator-block-size=16777216"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-profiler-editor-allocator-block-size=1048576"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-temp-allocator-size-main=4194304"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-job-temp-allocator-block-size=2097152"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-job-temp-allocator-block-size-background=1048576"
+11-21 11:04:23.198  4004  4026 D Unity   :     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+11-21 11:04:23.376  4004  4004 I Unity   : windowFocusChanged: true
+11-21 11:04:23.529  4004  4026 D Unity   : Enabling Unity systrace
+11-21 11:04:23.529  4004  4026 D Unity   : Starting Unity systrace
+11-21 11:04:23.827  4004  4026 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: -2, quality: -1
+11-21 11:04:23.842  4004  4026 D Unity   : [VFS] Mount /data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk
+11-21 11:04:23.937  4004  4026 E Unity   : java.lang.ClassNotFoundException: Didn't find class "com.google.android.play.core.assetpacks.AssetPackManager" on path: DexPathList[[zip file "/data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/lib/arm64, /data/app/~~CPpClgAkOsCzk3xoPEHH3w==/com.fitquest.rpg.simulation-a5u47TdNXg7qvg24iZIfZQ==/base.apk!/lib/arm64-v8a, /system/lib64, /system_ext/lib64]]
+11-21 11:04:23.982  4004  4026 I Unity   : SystemInfo CPU = ARM64 FP ASIMD AES, Cores = 4, Memory = 1974mb
+11-21 11:04:23.984  4004  4026 I Unity   : SystemInfo ARM big.LITTLE configuration: 4 big (mask: 0xf), 0 little (mask: 0x0)
+11-21 11:04:23.997  4004  4026 I Unity   : ApplicationInfo 'com.fitquest.rpg.simulation', Version '1.0', Min API Level '26', Target API Level '36'
+11-21 11:04:23.997  4004  4026 I Unity   : Built from '6000.6/staging' branch, Version '6000.6.9f1 (8c45277fb9c5)', Build type 'Development', Scripting Backend 'il2cpp', CPU 'arm64-v8a', Stripping 'Enabled'
+11-21 11:04:23.997  4004  4026 I Unity   : Device Model 'Google sdk_gphone64_arm64', OS 'Android OS 16 (API 36)'
+11-21 11:04:24.000  4004  4026 D Unity   : Determine if il2cpp resources need to be extracted:
+11-21 11:04:24.033  4004  4026 D Unity   :     il2cpp resources are up to date, not extracting
+11-21 11:04:24.377  4004  4026 D Unity   : CodeReloadManager initialized
+11-21 11:04:24.377  4004  4026 D Unity   : InitializeScriptEngine OK (0x782fa27e80)
+11-21 11:04:24.377  4004  4026 D Unity   : [EGL] Attaching window :0xb40000775a822eb0
+11-21 11:04:24.378  4004  4026 D Unity   : Found 2 interfaces on host :
+11-21 11:04:24.378  4004  4026 D Unity   :  0) 10.0.2.15
+11-21 11:04:24.378  4004  4026 D Unity   :  1) 10.0.2.16
+11-21 11:04:24.378  4004  4026 D Unity   : 
+11-21 11:04:24.380  4004  4026 D Unity   : Player connection [504727418112]  Target information:
+11-21 11:04:24.380  4004  4026 D Unity   : 
+11-21 11:04:24.380  4004  4026 D Unity   : Player connection [504727418112]  * "[IP] 10.0.2.15 [Port] 55000 [Flags] 2 [Guid] 686621356 [EditorId] 562175181 [Version] 1048832 [Id] AndroidPlayer(11,Google_sdk_gphone64_arm64@10.0.2.16) [Debug] 0 [PackageName] AndroidPlayer [ProjectName] FitQuest Simulation" 
+11-21 11:04:24.380  4004  4026 D Unity   : 
+11-21 11:04:24.380  4004  4026 D Unity   : Player connection [504727418112]  * "[IP] 10.0.2.16 [Port] 55000 [Flags] 2 [Guid] 686621356 [EditorId] 562175181 [Version] 1048832 [Id] AndroidPlayer(11,Google_sdk_gphone64_arm64@10.0.2.16) [Debug] 0 [PackageName] AndroidPlayer [ProjectName] FitQuest Simulation" 
+11-21 11:04:24.380  4004  4026 D Unity   : 
+11-21 11:04:24.380  4004  4026 D Unity   : Player connection [504727418112] Started UDP target info broadcast (1) on [225.0.0.222:54997].
+11-21 11:04:24.380  4004  4026 D Unity   : 
+11-21 11:04:24.396  4004  4026 D Unity   : Input System module state changed to: Initialized.
+11-21 11:04:24.400  4004  4026 D Unity   : [Physics::Module] Initialized fallback backend.
+11-21 11:04:24.401  4004  4026 D Unity   : [Physics::Module] Id: 0xdecafbad
+11-21 11:04:24.413  4004  4026 D Unity   : PlayerInitEngineNoGraphics OK
+11-21 11:04:24.413  4004  4026 I Unity   : Company Name: FitQuest
+11-21 11:04:24.413  4004  4026 I Unity   : Product Name: FitQuest Simulation
+11-21 11:04:24.413  4004  4026 D Unity   : AndroidGraphics::Startup window =  0xb40000775a822eb0
+11-21 11:04:24.413  4004  4026 D Unity   : [EGL] Attaching window :0xb40000775a822eb0
+11-21 11:04:24.417  4004  4026 D Unity   : GfxDevice: creating device client; kGfxThreadingModeThreaded
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: count=13
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_EXT_debug_report [enabled=0, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_EXT_debug_utils [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_EXT_surface_maintenance1 [enabled=0, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_EXT_swapchain_colorspace [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_GOOGLE_surfaceless_query [enabled=0, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_android_surface [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_fence_capabilities [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_memory_capabilities [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_external_semaphore_capabilities [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_get_physical_device_properties2 [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_get_surface_capabilities2 [enabled=0, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_surface [enabled=1, external=0]
+11-21 11:04:24.493  4004  4026 D Unity   : [Vulkan init] extensions: name=VK_KHR_surface_protected_capabilities [enabled=0, external=0]
+11-21 11:04:24.505  4004  4026 D Unity   : [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=0x0
+11-21 11:04:24.505  4004  4026 D Unity   : [Vulkan init] Physical Device 0xb40000777a86a710 [0]: "SwiftShader Device (LLVM 10.0.0)" deviceType=4 vendorID=1ae0 deviceID=c0de
+11-21 11:04:24.505  4004  4026 D Unity   : Vulkan detection: 0
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] Request: ES 3.2 RGB 000 0/0
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] Checking ES 3.2 support...
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] ES3.2 not supported
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] Request: ES 3.1+AEP RGB 000 0/0
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] Checking ES 3.1 support...
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] ES 3.1 support detected
+11-21 11:04:24.559  4004  4026 D Unity   : [EGL] Found: ID[1] ES 3.1+AEP RGB 888 24/8
+11-21 11:04:24.559  4004  4026 D Unity   : GfxDevice: creating device client; kGfxThreadingModeThreaded
+11-21 11:04:24.560  4004  4026 D Unity   : [EGL] Request: ES 3.2 RGB 000 0/0
+11-21 11:04:24.561  4004  4026 D Unity   : [EGL] Request: ES 3.1+AEP RGB 000 0/0
+11-21 11:04:24.561  4004  4026 D Unity   : [EGL] Found: ID[1] ES 3.1+AEP RGB 888 24/8
+11-21 11:04:24.561  4004  4026 D Unity   : [EGL] Request: ES 3.0 RGBA 8888 0/0
+11-21 11:04:24.561  4004  4026 D Unity   : [EGL] Found: ID[2] ES 3.0 RGBA 8888 24/8
+11-21 11:04:24.562  4004  4026 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:04:24.595  4004  4026 D Unity   : Renderer: Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.2.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver-5.0.0))
+11-21 11:04:24.595  4004  4026 D Unity   : Vendor:   Google (Google Inc. (Google))
+11-21 11:04:24.595  4004  4026 D Unity   : Version:  OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.1 git hash: fbf66f49c7cc))
+11-21 11:04:24.595  4004  4026 D Unity   : GLES:     3
+11-21 11:04:24.595  4004  4026 D Unity   :  GL_EXT_debug_marker GL_EXT_robustness GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_standard_derivatives GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_draw_buffers_indexed GL_EXT_clip_cull_distance ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_i
+11-21 11:04:24.595  4004  4026 D Unity   : gnored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_multi_configs GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_1
+11-21 11:04:24.601  4004  4026 D Unity   : OPENGL LOG: Creating OpenGL ES 3.1 graphics device ; Context level  <OpenGL ES 3.1> ; Context handle -897379744
+11-21 11:04:24.619  4004  4026 D Unity   : [EGL] Attaching window :0xb40000775a822eb0
+11-21 11:04:24.638  4004  4026 D Unity   : Requested framebuffer: resolution[1080x2424], rgba[8/8/8/8], depth+stencil[on], samples[1]
+11-21 11:04:24.642  4004  4026 D Unity   : Created framebuffer: resolution[1080x2424], rgba[8/8/8/8], depth+stencil[24/8], samples[0] 
+11-21 11:04:24.680  4004  4026 D Unity   : SwappyWrapper: InitSwappyWrapper() succeeded.
+11-21 11:04:24.730  4004  4026 D Unity   : [EGL] Attaching window :0xb40000775a822eb0
+11-21 11:04:24.730  4004  4026 D Unity   : Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+11-21 11:04:24.730  4004  4026 D Unity   : [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] Selected backend (deferred post-plugins).
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] Name: PhysX
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] Id: 0xf2b8ea05
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] SDK Version: 4.1.2
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] Integration Version: 1.0.0
+11-21 11:04:25.041  4004  4026 D Unity   : [Physics::Module] Threading Mode: Multi-Threaded
+11-21 11:04:25.338  4004  4026 D Unity   : PlayerInitEngineGraphics OK
+11-21 11:04:25.375  4004  4026 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: -1, quality: 2
+11-21 11:04:25.380  4004  4026 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:04:25.465  4004  4026 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: 0, quality: 2
+11-21 11:04:27.564  4004  4026 D Unity   : UnloadTime: 2.708459 ms
+11-21 11:04:27.775  4004  4026 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: 0, quality: 2
+11-21 11:04:27.817  4004  4026 D Unity   : Using Java Choreographer.
+11-21 11:04:27.876  4004  4026 D Unity   : Stopping Unity systrace
+11-21 11:04:27.877  4004  4026 I Unity   : SetGameState: isLoading: true, mode: UNKNOWN, label: 1, quality: 2
+11-21 11:04:28.338  4004  4079 D Unity   : Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+11-21 11:04:28.538  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/GaussianDepthOfField' is not supported or has been stripped from the build (in 'GaussianDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldGaussianPostProcessPass:.ctor(Shader)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : 
+11-21 11:04:28.538  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/GaussianDepthOfField' is not supported or has been stripped from the build (in 'GaussianDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldGaussianPostProcessPass:.ctor(Shader)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : 
+11-21 11:04:28.538  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/BokehDepthOfField' is not supported or has been stripped from the build (in 'BokehDepthOfField'). PostProcessing render passes will not execute.
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.DepthOfFieldBokehPostProcessPass:.ctor(Shader)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.538  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.538  4004  4026 I Unity   : 
+11-21 11:04:28.539  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/CameraMotionBlur' is not supported or has been stripped from the build (in 'MotionBlur'). PostProcessing render passes will not execute.
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.MotionBlurPostProcessPass:.ctor(Shader)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : 
+11-21 11:04:28.539  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/PaniniProjection' is not supported or has been stripped from the build (in 'PaniniProjection'). PostProcessing render passes will not execute.
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PaniniProjectionPostProcessPass:.ctor(Shader)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : 
+11-21 11:04:28.539  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : 
+11-21 11:04:28.539  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.539  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.539  4004  4026 I Unity   : 
+11-21 11:04:28.540  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : 
+11-21 11:04:28.540  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : 
+11-21 11:04:28.540  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : 
+11-21 11:04:28.540  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.540  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.540  4004  4026 I Unity   : 
+11-21 11:04:28.541  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.541  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.541  4004  4026 I Unity   : 
+11-21 11:04:28.548  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : 
+11-21 11:04:28.548  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : 
+11-21 11:04:28.548  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : 
+11-21 11:04:28.548  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.548  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.548  4004  4026 I Unity   : 
+11-21 11:04:28.551  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.551  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.551  4004  4026 I Unity   : 
+11-21 11:04:28.552  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : 
+11-21 11:04:28.552  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : 
+11-21 11:04:28.552  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : 
+11-21 11:04:28.552  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : 
+11-21 11:04:28.552  4004  4026 I Unity   : Shader 'Hidden/Universal Render Pipeline/Bloom' is not supported or has been stripped from the build (in 'Bloom'). PostProcessing render passes will not execute.
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcessUtils:LoadShader(Shader, String, LogType)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.BloomPostProcessPass:.ctor(Shader)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.PostProcess:.ctor(PostProcessData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2D:.ctor(Renderer2DData)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.Renderer2DData:Create()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreateRenderers()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset:CreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+11-21 11:04:28.552  4004  4026 I Unity   : UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+11-21 11:04:28.552  4004  4026 I Unity   : 
+11-21 11:04:28.662  4004  4026 D Unity   : ANativeWindow: (1080/2424) RequestedResolution: (0/0) RenderingResolution: (0/0) EGLSurface: (1080/2424)
+11-21 11:04:28.668  4004  4026 D Unity   : UnloadTime: 3.092708 ms
+11-21 11:04:28.832  4004  4026 I Unity   : SetGameState: isLoading: false, mode: UNKNOWN, label: 1, quality: 2
+11-21 11:04:28.845  4004  4026 D Unity   : Unloading 4 unused Assets / (6.0 MB). Loaded Objects now: 2913.
+11-21 11:04:28.845  4004  4026 D Unity   : Memory consumption went from 80.5 MB to 74.5 MB.
+11-21 11:04:28.845  4004  4026 D Unity   : Total: 12.748791 ms (FindLiveObjects: 0.114042 ms CreateObjectMapping: 0.050709 ms MarkObjects: 12.534292 ms  DeleteObjects: 0.030417 ms)
+11-21 11:04:28.845  4004  4026 D Unity   : 

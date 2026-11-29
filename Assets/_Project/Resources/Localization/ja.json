@@ -1,0 +1,864 @@
+{
+  "Entries": [
+    {
+      "Key": "Battle",
+      "Value": "バトル"
+    },
+    {
+      "Key": "Character",
+      "Value": "キャラクター"
+    },
+    {
+      "Key": "Activity",
+      "Value": "アクティビティ"
+    },
+    {
+      "Key": "Quest",
+      "Value": "クエスト"
+    },
+    {
+      "Key": "Shop",
+      "Value": "ショップ"
+    },
+    {
+      "Key": "SET",
+      "Value": "設定"
+    },
+    {
+      "Key": "SYNC",
+      "Value": "同期"
+    },
+    {
+      "Key": "MOCK +1,000 STEPS",
+      "Value": "テスト歩数 +1,000"
+    },
+    {
+      "Key": "header",
+      "Value": "フィットクエスト · Lv {0}\nゴールド {1:N0}   ジェム {2:N0}"
+    },
+    {
+      "Key": "summary",
+      "Value": "ステージ {0} · {1}/{2} {3}\n今日 {4:N0}歩\n運動経験値 {5:N0}"
+    },
+    {
+      "Key": "boss",
+      "Value": "ボス"
+    },
+    {
+      "Key": "slime",
+      "Value": "森のスライム"
+    },
+    {
+      "Key": "guardian",
+      "Value": "森の守護者"
+    },
+    {
+      "Key": "battle_detail",
+      "Value": "自動戦闘 · {0}\nキャラHP {1}/{2}   敵HP {3}/{4}\n{5}"
+    },
+    {
+      "Key": "character_detail",
+      "Value": "レベル {0} · 経験値 {1}/{2}\nHP {3}/{4}  攻撃 {5}  防御 {6}\n敏捷 {7:F1}  会心 {8:P0}  スタミナ {9}\n成長ポイント {10}"
+    },
+    {
+      "Key": "activity_detail",
+      "Value": "アクティビティ · {0}\n今日 {1:N0}歩 · 累計運動経験値 {2:N0}\n{3}"
+    },
+    {
+      "Key": "mock",
+      "Value": "シミュレーション · テストデータ"
+    },
+    {
+      "Key": "unavailable",
+      "Value": "健康データ未連携"
+    },
+    {
+      "Key": "quest_detail",
+      "Value": "クエスト\n今後の更新で追加予定（フェーズ3）"
+    },
+    {
+      "Key": "shop_detail",
+      "Value": "ショップ\n今後の更新で追加予定（フェーズ4）"
+    },
+    {
+      "Key": "hero",
+      "Value": "キャラ"
+    },
+    {
+      "Key": "enemy",
+      "Value": "敵"
+    },
+    {
+      "Key": "critical",
+      "Value": "会心"
+    },
+    {
+      "Key": "synced",
+      "Value": "同期完了 · 経験値 +{0}"
+    },
+    {
+      "Key": "health_unavailable",
+      "Value": "この端末では健康データを利用できません"
+    },
+    {
+      "Key": "save_error",
+      "Value": "保存できません。空き容量を確認してください。"
+    },
+    {
+      "Key": "sync_error",
+      "Value": "健康データを同期できませんでした"
+    },
+    {
+      "Key": "load_error",
+      "Value": "セーブデータを読み込めません"
+    },
+    {
+      "Key": "balance_error",
+      "Value": "ゲーム設定を読み込めません"
+    },
+    {
+      "Key": "language",
+      "Value": "言語"
+    },
+    {
+      "Key": "close",
+      "Value": "閉じる"
+    },
+    {
+      "Key": "sound",
+      "Value": "サウンド：{0}"
+    },
+    {
+      "Key": "on",
+      "Value": "オン"
+    },
+    {
+      "Key": "off",
+      "Value": "オフ"
+    },
+    {
+      "Key": "settings_note",
+      "Value": "言語と設定は端末内に保存されます。"
+    },
+    {
+      "Key": "journey_subtitle",
+      "Value": "今日の一歩が、新しい冒険に"
+    },
+    {
+      "Key": "chapter",
+      "Value": "CHAPTER 01 · 夜明けの森"
+    },
+    {
+      "Key": "forest_title",
+      "Value": "夜明けの森  {0}"
+    },
+    {
+      "Key": "auto_label",
+      "Value": "自動戦闘"
+    },
+    {
+      "Key": "encounter",
+      "Value": "{0} / {1}   ·   {2}"
+    },
+    {
+      "Key": "forest_enemy",
+      "Value": "森での出会い"
+    },
+    {
+      "Key": "today_steps",
+      "Value": "今日の歩数"
+    },
+    {
+      "Key": "steps_value",
+      "Value": "{0:N0} 歩"
+    },
+    {
+      "Key": "step_goal",
+      "Value": "1日の目標 {0:N0}歩 · 自分のペースで"
+    },
+    {
+      "Key": "growth_small",
+      "Value": "成長ポイント\n{0:N0} P"
+    },
+    {
+      "Key": "grow_now",
+      "Value": "キャラクターを育てる"
+    },
+    {
+      "Key": "activity_view",
+      "Value": "活動記録"
+    },
+    {
+      "Key": "equipment",
+      "Value": "装備"
+    },
+    {
+      "Key": "traveler_level",
+      "Value": "冒険者 · Lv {0}"
+    },
+    {
+      "Key": "stat_summary",
+      "Value": "攻撃力  {0}\n最大HP  {1}\n防御力  {2}"
+    },
+    {
+      "Key": "forge_title",
+      "Value": "ゴールド強化"
+    },
+    {
+      "Key": "growth_title",
+      "Value": "歩いて得た成長"
+    },
+    {
+      "Key": "growth_available",
+      "Value": "使用可能 {0:N0} P · 運動で獲得"
+    },
+    {
+      "Key": "gold_available",
+      "Value": "所持ゴールド {0:N0}"
+    },
+    {
+      "Key": "attack_upgrade",
+      "Value": "攻撃強化\n必要 {0:N0}"
+    },
+    {
+      "Key": "health_upgrade",
+      "Value": "HP強化\n必要 {0:N0}"
+    },
+    {
+      "Key": "growth_tip",
+      "Value": "運動ポイントで能力を永続強化。\n休息日もバトルを楽しめます。"
+    },
+    {
+      "Key": "recent_steps",
+      "Value": "最近の歩数"
+    },
+    {
+      "Key": "no_history",
+      "Value": "まだ記録がありません。冒険を始めましょう。"
+    },
+    {
+      "Key": "reward_history",
+      "Value": "報酬履歴"
+    },
+    {
+      "Key": "source_exercise",
+      "Value": "運動"
+    },
+    {
+      "Key": "source_boss",
+      "Value": "ボス"
+    },
+    {
+      "Key": "source_quest",
+      "Value": "クエスト"
+    },
+    {
+      "Key": "source_offline",
+      "Value": "オフライン"
+    },
+    {
+      "Key": "reward_line",
+      "Value": "ゴールド {0} · 経験値 {1} · 成長 {2} P"
+    },
+    {
+      "Key": "quest_intro",
+      "Value": "小さな目標を達成して報酬を獲得。\n毎日新しい目標が始まります。"
+    },
+    {
+      "Key": "quest_walk",
+      "Value": "気軽な散歩"
+    },
+    {
+      "Key": "quest_journey",
+      "Value": "今日の冒険"
+    },
+    {
+      "Key": "quest_hunt",
+      "Value": "森の守り手"
+    },
+    {
+      "Key": "quest_progress",
+      "Value": "進捗 {0:N0} / {1:N0}"
+    },
+    {
+      "Key": "claimed",
+      "Value": "受取済み"
+    },
+    {
+      "Key": "claim_gold",
+      "Value": "{0}ゴールドを受け取る"
+    },
+    {
+      "Key": "claim_growth",
+      "Value": "成長ポイント 2 P を受け取る"
+    },
+    {
+      "Key": "claim",
+      "Value": "報酬を受け取る"
+    },
+    {
+      "Key": "offline_title",
+      "Value": "留守中の冒険"
+    },
+    {
+      "Key": "offline_detail",
+      "Value": "{0:N0}ゴールド獲得可能\n最大{1}時間まで蓄積します。"
+    },
+    {
+      "Key": "equipment_intro",
+      "Value": "ボスを倒して装備を入手。\n武器は攻撃力、防具はHPを上げます。"
+    },
+    {
+      "Key": "empty_equipment",
+      "Value": "最初のボスが装備を守っています。\nステージをクリアしましょう。"
+    },
+    {
+      "Key": "weapon",
+      "Value": "旅人の剣"
+    },
+    {
+      "Key": "armor",
+      "Value": "森のマント"
+    },
+    {
+      "Key": "tier",
+      "Value": "ランク {0}"
+    },
+    {
+      "Key": "equipment_attack",
+      "Value": "攻撃力 +{0}"
+    },
+    {
+      "Key": "equipment_health",
+      "Value": "最大HP +{0}"
+    },
+    {
+      "Key": "equip",
+      "Value": "装備する"
+    },
+    {
+      "Key": "equipped",
+      "Value": "装備中"
+    },
+    {
+      "Key": "upgrade_done",
+      "Value": "さらに強くなりました！"
+    },
+    {
+      "Key": "not_enough",
+      "Value": "必要な資源が足りません"
+    },
+    {
+      "Key": "quest_claimed",
+      "Value": "クエスト報酬を受け取りました"
+    },
+    {
+      "Key": "quest_not_ready",
+      "Value": "まだ目標に達していません"
+    },
+    {
+      "Key": "offline_claimed",
+      "Value": "オフライン報酬：+{0:N0}ゴールド"
+    },
+    {
+      "Key": "earned_exercise",
+      "Value": "歩いた分だけ成長 · 経験値 +{0}"
+    },
+    {
+      "Key": "stage_clear",
+      "Value": "ステージ{0}クリア · 装備報酬"
+    },
+    {
+      "Key": "level_up",
+      "Value": "レベル{0}達成！"
+    },
+    {
+      "Key": "connect_health",
+      "Value": "健康データを連携"
+    },
+    {
+      "Key": "syncing",
+      "Value": "活動を確認中…"
+    },
+    {
+      "Key": "health_ready",
+      "Value": "健康データ連携済み"
+    },
+    {
+      "Key": "health_empty",
+      "Value": "読み取れる歩数記録がありません"
+    },
+    {
+      "Key": "health_denied",
+      "Value": "歩数の読み取り権限が必要です"
+    },
+    {
+      "Key": "health_not_connected",
+      "Value": "健康データを連携すると歩数が自動反映されます"
+    },
+    {
+      "Key": "health_error",
+      "Value": "取得に失敗しました。もう一度お試しください。"
+    },
+    {
+      "Key": "welcome_title",
+      "Value": "あなたの一歩を、冒険に"
+    },
+    {
+      "Key": "welcome_body",
+      "Value": "歩いて帰るとキャラクターが成長。\n\n歩数で成長ポイント、バトルでゴールドと装備を獲得。\n\n休息日も気軽に楽しめます。"
+    },
+    {
+      "Key": "start_later",
+      "Value": "あとで連携"
+    },
+    {
+      "Key": "agree_connect",
+      "Value": "確認して連携する"
+    },
+    {
+      "Key": "health_explanation",
+      "Value": "歩数・移動距離・運動時間・活動カロリー・睡眠時間を読み取ります。歩数は経験値と成長ポイントに、その他は活動表示に使用します。\n\n過去7日間のみを読み取り、記録の変更や外部送信はしません。一部の権限だけでも利用できます。取得できない項目は — と表示します。"
+    },
+    {
+      "Key": "privacy",
+      "Value": "データの利用について"
+    },
+    {
+      "Key": "privacy_body",
+      "Value": "日別の歩数報酬基準と付与記録は端末に保存します。その他の健康項目は画面表示のみで、保存ファイルには記録しません。\n\n広告への利用や外部送信はしません。ヘルスケアまたはHealth Connectで権限を取り消せます。\n\nアプリデータの削除で進行状況も消えます。医療サービスではありません。"
+    },
+    {
+      "Key": "simulation_label",
+      "Value": "プレイテスト · 仮想アクティビティ"
+    },
+    {
+      "Key": "boss_warning",
+      "Value": "強攻撃の準備！"
+    },
+    {
+      "Key": "journey_title",
+      "Value": "冒険の足跡"
+    },
+    {
+      "Key": "journey_stage",
+      "Value": "森ステージ {0} 初クリア"
+    },
+    {
+      "Key": "journey_next",
+      "Value": "次の目標 · 森 {0} クリア"
+    },
+    {
+      "Key": "journey_ready",
+      "Value": "目標達成 · クエストで報酬を受取"
+    },
+    {
+      "Key": "journey_complete",
+      "Value": "森の開拓者 · 全目標達成"
+    },
+    {
+      "Key": "journey_claimed",
+      "Value": "初クリア報酬を受け取りました。"
+    },
+    {
+      "Key": "journey_locked",
+      "Value": "ステージ {0} クリアで受取"
+    },
+    {
+      "Key": "source_journey",
+      "Value": "冒険実績"
+    },
+    {
+      "Key": "recovering",
+      "Value": "休憩中 · {0}秒"
+    },
+    {
+      "Key": "defeat_tip",
+      "Value": "休んでから再挑戦。強化や装備を確認しましょう。"
+    },
+    {
+      "Key": "save_warning",
+      "Value": "保存失敗 · アプリを閉じる前に空き容量を確認してください。"
+    },
+    {
+      "Key": "load_blocked",
+      "Value": "進行状況を読み込めません"
+    },
+    {
+      "Key": "load_blocked_body",
+      "Value": "セーブファイルは初期化せず保持しています。空き容量を確認して再試行してください。解決しない場合はバックアップしてサポートへお問い合わせください。"
+    },
+    {
+      "Key": "retry_load",
+      "Value": "再読み込み"
+    },
+    {
+      "Key": "distance_value",
+      "Value": "移動距離  {0:F2} km"
+    },
+    {
+      "Key": "exercise_value",
+      "Value": "運動時間  {0:F0} 分"
+    },
+    {
+      "Key": "calories_value",
+      "Value": "活動カロリー  {0:F0} kcal"
+    },
+    {
+      "Key": "sleep_value",
+      "Value": "睡眠時間  {0:F1} 時間"
+    },
+    {
+      "Key": "distance_missing",
+      "Value": "移動距離  —"
+    },
+    {
+      "Key": "exercise_missing",
+      "Value": "運動時間  —"
+    },
+    {
+      "Key": "calories_missing",
+      "Value": "活動カロリー  —"
+    },
+    {
+      "Key": "sleep_missing",
+      "Value": "睡眠時間  —"
+    },
+    {
+      "Key": "job_adventurer",
+      "Value": "冒険者"
+    },
+    {
+      "Key": "job_warrior",
+      "Value": "戦士"
+    },
+    {
+      "Key": "job_ranger",
+      "Value": "弓使い"
+    },
+    {
+      "Key": "job_guardian",
+      "Value": "守護者"
+    },
+    {
+      "Key": "job_desc_warrior",
+      "Value": "攻撃強化・強打"
+    },
+    {
+      "Key": "job_desc_ranger",
+      "Value": "高速攻撃・連射"
+    },
+    {
+      "Key": "job_desc_guardian",
+      "Value": "防御強化・回復攻撃"
+    },
+    {
+      "Key": "job_status",
+      "Value": "職業：{0}・Lv.{1}で解放"
+    },
+    {
+      "Key": "job_select",
+      "Value": "選択"
+    },
+    {
+      "Key": "job_changed",
+      "Value": "職業を変更しました。"
+    },
+    {
+      "Key": "skill_adventurer",
+      "Value": "職業を選択してください"
+    },
+    {
+      "Key": "skill_warrior",
+      "Value": "強打"
+    },
+    {
+      "Key": "skill_ranger",
+      "Value": "連射"
+    },
+    {
+      "Key": "skill_guardian",
+      "Value": "守護の一撃"
+    },
+    {
+      "Key": "skill_status",
+      "Value": "{0}・スキルLv.{1}"
+    },
+    {
+      "Key": "skill_cooldown",
+      "Value": "自動発動・再使用まで{0:F1}秒"
+    },
+    {
+      "Key": "skill_auto_on",
+      "Value": "自動スキル ON"
+    },
+    {
+      "Key": "skill_auto_off",
+      "Value": "自動スキル OFF"
+    },
+    {
+      "Key": "skill_upgrade",
+      "Value": "強化・成長{0}"
+    },
+    {
+      "Key": "skill_used",
+      "Value": "{0}発動！"
+    },
+    {
+      "Key": "region_forest",
+      "Value": "始まりの森"
+    },
+    {
+      "Key": "region_ruins",
+      "Value": "黄昏の遺跡"
+    },
+    {
+      "Key": "region_frost",
+      "Value": "霜の峡谷"
+    },
+    {
+      "Key": "region_volcano",
+      "Value": "残り火の山脈"
+    },
+    {
+      "Key": "region_stage",
+      "Value": "{0}・{1}"
+    },
+    {
+      "Key": "region_progress",
+      "Value": "{0}・ステージ{1}～・{2}"
+    },
+    {
+      "Key": "region_open",
+      "Value": "開放"
+    },
+    {
+      "Key": "region_locked",
+      "Value": "未開放"
+    },
+    {
+      "Key": "inventory_count",
+      "Value": "所持品・{0}個"
+    },
+    {
+      "Key": "enhance_cost",
+      "Value": "強化\n{0}ゴールド"
+    },
+    {
+      "Key": "enhance_max",
+      "Value": "強化済み"
+    },
+    {
+      "Key": "monster_forest",
+      "Value": "森のスライム"
+    },
+    {
+      "Key": "monster_forest_boss",
+      "Value": "森の守護者"
+    },
+    {
+      "Key": "monster_ruins",
+      "Value": "遺跡スライム"
+    },
+    {
+      "Key": "monster_ruins_boss",
+      "Value": "遺跡の番人"
+    },
+    {
+      "Key": "monster_frost",
+      "Value": "霜スライム"
+    },
+    {
+      "Key": "monster_frost_boss",
+      "Value": "霜の巨人"
+    },
+    {
+      "Key": "monster_volcano",
+      "Value": "残り火スライム"
+    },
+    {
+      "Key": "monster_volcano_boss",
+      "Value": "残り火の王"
+    },
+    {
+      "Key": "walk_journey",
+      "Value": "最初の7回のおさんぽ"
+    },
+    {
+      "Key": "walk_intro",
+      "Value": "休んでも大丈夫。今日の歩みが勇者の成長とごほうびにつながります。"
+    },
+    {
+      "Key": "walk_goal",
+      "Value": "今日の目標・{0:N0}歩"
+    },
+    {
+      "Key": "walk_progress",
+      "Value": "{0:N0} / {1:N0}歩"
+    },
+    {
+      "Key": "walk_button",
+      "Value": "今日のおさんぽ報酬を受け取る"
+    },
+    {
+      "Key": "walk_reward",
+      "Value": "{0}回目のおさんぽ・{1}ゴールド・成長ポイント{2}"
+    },
+    {
+      "Key": "walk_count",
+      "Value": "{0} / 7回のおさんぽ"
+    },
+    {
+      "Key": "walk_received",
+      "Value": "今日のおさんぽ報酬を受け取りました！"
+    },
+    {
+      "Key": "walk_goal_label",
+      "Value": "目標を選んでください"
+    },
+    {
+      "Key": "walk_aura_label",
+      "Value": "冒険者のオーラ"
+    },
+    {
+      "Key": "aura_none",
+      "Value": "なし"
+    },
+    {
+      "Key": "aura_lantern",
+      "Value": "ほたるのランタン"
+    },
+    {
+      "Key": "aura_dawn",
+      "Value": "夜明けの光"
+    },
+    {
+      "Key": "aura_locked",
+      "Value": "おさんぽ{0}回で解放"
+    },
+    {
+      "Key": "activity_receipt",
+      "Value": "おさんぽパワー！ +{0} XP\n成長ポイント +{1}\n{2}"
+    },
+    {
+      "Key": "receipt_level",
+      "Value": "レベル +{0}"
+    },
+    {
+      "Key": "receipt_stats",
+      "Value": "攻撃 +{0}・最大HP +{1}"
+    },
+    {
+      "Key": "chapter_next",
+      "Value": "次の章までボス{0}体"
+    },
+    {
+      "Key": "chapter_ready",
+      "Value": "新しい地域が開放されました！"
+    },
+    {
+      "Key": "walk_goal_500",
+      "Value": "気軽に・500"
+    },
+    {
+      "Key": "walk_goal_1000",
+      "Value": "しっかり・1,000"
+    },
+    {
+      "Key": "walk_goal_2000",
+      "Value": "チャレンジ・2,000"
+    },
+    {
+      "Key": "walk_first_title",
+      "Value": "はじめてのおさんぽ"
+    },
+    {
+      "Key": "walk_first_body",
+      "Value": "休んでも大丈夫。歩いた日に選んだ目標を達成しましょう。"
+    },
+    {
+      "Key": "walk_today_progress",
+      "Value": "今日 {0}歩 / 目標 {1}歩"
+    },
+    {
+      "Key": "walk_claim",
+      "Value": "おさんぽ報酬を受け取る"
+    },
+    {
+      "Key": "walk_reward_title",
+      "Value": "おさんぽ報酬"
+    },
+    {
+      "Key": "walk_growth_class",
+      "Value": "職業成長 +{0}"
+    },
+    {
+      "Key": "walk_level_up",
+      "Value": "レベル +{0}"
+    },
+    {
+      "Key": "walk_chapter",
+      "Value": "次の地域への道"
+    },
+    {
+      "Key": "walk_today_goal",
+      "Value": "今日の目標"
+    },
+    {
+      "Key": "walk_choose_aura",
+      "Value": "オーラを選ぶ"
+    },
+    {
+      "Key": "walk_aura_earn",
+      "Value": "条件達成で獲得できます。"
+    },
+    {
+      "Key": "walk_first_weapon",
+      "Value": "初めての武器を獲得！装備で強化できます。"
+    },
+    {
+      "Key": "walk_no_streak",
+      "Value": "連続記録はありません。歩いた回数はそのまま続きます。"
+    },
+    {
+      "Key": "walk_health_sync",
+      "Value": "活動データを同期すると実際の歩数報酬を受け取れます。"
+    },
+    {
+      "Key": "walk_receipt_title",
+      "Value": "歩みが成長に変わる瞬間"
+    },
+    {
+      "Key": "dodge",
+      "Value": "回避"
+    },
+    {
+      "Key": "dodge_cooldown",
+      "Value": "回避待機 {0}秒"
+    },
+    {
+      "Key": "dodge_ready",
+      "Value": "回避！"
+    },
+    {
+      "Key": "dodge_success",
+      "Value": "回避成功！"
+    },
+    {
+      "Key": "attack_warning",
+      "Value": "攻撃が来る！今すぐ回避！"
+    },
+    {
+      "Key": "dodge_swipe_hint",
+      "Value": "ドラッグで移動 · 素早く弾いてダッシュ"
+    },
+    {
+      "Key": "move_hint",
+      "Value": "ドラッグで移動 · 素早く弾いてダッシュ"
+    },
+    {
+      "Key": "chase_hint",
+      "Value": "敵が遠くにいます · 画面をタップして追いかけよう"
+    }
+  ]
+}

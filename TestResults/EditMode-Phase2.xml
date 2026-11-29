@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="38" result="Passed" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.1214205">
+  <test-suite type="TestSuite" id="1000" name="FitQuestRPG" fullname="FitQuestRPG" runstate="Runnable" testcasecount="38" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.121421" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1046" name="FitQuest.Tests.dll" fullname="/Users/jongseowon/Documents/ChatGPT/FitQuestRPG/Library/ScriptAssemblies/FitQuest.Tests.dll" runstate="Runnable" testcasecount="38" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.115155" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="32639" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1047" name="FitQuest" fullname="FitQuest" runstate="Runnable" testcasecount="38" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.114408" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1048" name="Tests" fullname="FitQuest.Tests" runstate="Runnable" testcasecount="38" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.113538" total="38" passed="38" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1002" name="GameTests" fullname="FitQuest.Tests.GameTests" classname="FitQuest.Tests.GameTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.044410" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="DamageHasFloorAndCritical" fullname="FitQuest.Tests.GameTests.DamageHasFloorAndCritical" methodname="DamageHasFloorAndCritical" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1891235181" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.009011" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="DefeatResetsEncounter" fullname="FitQuest.Tests.GameTests.DefeatResetsEncounter" methodname="DefeatResetsEncounter" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1002032317" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.003597" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1005" name="DeniedOrAbsentDataGiveNoRewards" fullname="FitQuest.Tests.GameTests.DeniedOrAbsentDataGiveNoRewards" methodname="DeniedOrAbsentDataGiveNoRewards" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1629160959" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000823" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1007" name="ExperienceLevelsMultipleTimes" fullname="FitQuest.Tests.GameTests.ExperienceLevelsMultipleTimes" methodname="ExperienceLevelsMultipleTimes" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1027510408" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000216" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1012" name="FutureVersionIsNotOverwritten" fullname="FitQuest.Tests.GameTests.FutureVersionIsNotOverwritten" methodname="FutureVersionIsNotOverwritten" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="151813688" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.005164" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="KillsProgressThroughBoss" fullname="FitQuest.Tests.GameTests.KillsProgressThroughBoss" methodname="KillsProgressThroughBoss" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1447040739" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.004848" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="NewDayPaysSeparately" fullname="FitQuest.Tests.GameTests.NewDayPaysSeparately" methodname="NewDayPaysSeparately" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1480254290" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.003983" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="RepeatedAndReducedTotalsNeverPayTwice" fullname="FitQuest.Tests.GameTests.RepeatedAndReducedTotalsNeverPayTwice" methodname="RepeatedAndReducedTotalsNeverPayTwice" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1651579520" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000255" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="SaveRoundTripPreservesDedupAndBackupRecovers" fullname="FitQuest.Tests.GameTests.SaveRoundTripPreservesDedupAndBackupRecovers" methodname="SaveRoundTripPreservesDedupAndBackupRecovers" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="1966635605" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.003838" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="SmallIncrementsPreserveRemainder" fullname="FitQuest.Tests.GameTests.SmallIncrementsPreserveRemainder" methodname="SmallIncrementsPreserveRemainder" classname="FitQuest.Tests.GameTests" runstate="Runnable" seed="390781703" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000231" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1013" name="HealthSyncTests" fullname="FitQuest.Tests.HealthSyncTests" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.007172" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1014" name="AdditionalMetricsWithoutStepsNeverGrantExerciseRewards" fullname="FitQuest.Tests.HealthSyncTests.AdditionalMetricsWithoutStepsNeverGrantExerciseRewards" methodname="AdditionalMetricsWithoutStepsNeverGrantExerciseRewards" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="1608611634" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000260" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1015" name="InvalidNativeMetricsAreUnavailableRatherThanDisplayedAsMeasurements" fullname="FitQuest.Tests.HealthSyncTests.InvalidNativeMetricsAreUnavailableRatherThanDisplayedAsMeasurements" methodname="InvalidNativeMetricsAreUnavailableRatherThanDisplayedAsMeasurements" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="1585473781" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001074" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1018" name="LateHistoricalRecordsPayOnlyNewAmounts" fullname="FitQuest.Tests.HealthSyncTests.LateHistoricalRecordsPayOnlyNewAmounts" methodname="LateHistoricalRecordsPayOnlyNewAmounts" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="1260445912" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000221" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1017" name="MockAndUnavailableProvidersReportExplicitStates" fullname="FitQuest.Tests.HealthSyncTests.MockAndUnavailableProvidersReportExplicitStates" methodname="MockAndUnavailableProvidersReportExplicitStates" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="255487394" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.003398" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1016" name="PermissionRevocationDoesNotErasePaidLedgerOrPayAgain" fullname="FitQuest.Tests.HealthSyncTests.PermissionRevocationDoesNotErasePaidLedgerOrPayAgain" methodname="PermissionRevocationDoesNotErasePaidLedgerOrPayAgain" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="1379397823" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000254" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1019" name="SavedAggregationOffsetDefinesQuestDayConsistently" fullname="FitQuest.Tests.HealthSyncTests.SavedAggregationOffsetDefinesQuestDayConsistently" methodname="SavedAggregationOffsetDefinesQuestDayConsistently" classname="FitQuest.Tests.HealthSyncTests" runstate="Runnable" seed="1373004127" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000198" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1020" name="LocalizationTests" fullname="FitQuest.Tests.LocalizationTests" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.038534" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1027" name="BundledFontsContainAllTranslatedGlyphs" fullname="FitQuest.Tests.LocalizationTests.BundledFontsContainAllTranslatedGlyphs" methodname="BundledFontsContainAllTranslatedGlyphs" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="756555253" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.025527" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1021" name="CatalogsHaveSameKeysAndValidPlaceholders" fullname="FitQuest.Tests.LocalizationTests.CatalogsHaveSameKeysAndValidPlaceholders" methodname="CatalogsHaveSameKeysAndValidPlaceholders" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="1874560263" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.006456" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1026" name="OldSettingsAndInvalidLanguageFallBackToKorean" fullname="FitQuest.Tests.LocalizationTests.OldSettingsAndInvalidLanguageFallBackToKorean" methodname="OldSettingsAndInvalidLanguageFallBackToKorean" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="1092690000" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000198" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1025" name="SelectedLanguageTranslatesAndSurvivesSave" fullname="FitQuest.Tests.LocalizationTests.SelectedLanguageTranslatesAndSurvivesSave" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.005138" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1022" name="SelectedLanguageTranslatesAndSurvivesSave(&quot;ko&quot;,&quot;전투&quot;)" fullname="FitQuest.Tests.LocalizationTests.SelectedLanguageTranslatesAndSurvivesSave(&quot;ko&quot;,&quot;전투&quot;)" methodname="SelectedLanguageTranslatesAndSurvivesSave" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="1292371409" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001387" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="SelectedLanguageTranslatesAndSurvivesSave(&quot;en&quot;,&quot;Battle&quot;)" fullname="FitQuest.Tests.LocalizationTests.SelectedLanguageTranslatesAndSurvivesSave(&quot;en&quot;,&quot;Battle&quot;)" methodname="SelectedLanguageTranslatesAndSurvivesSave" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="1866318218" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001259" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="SelectedLanguageTranslatesAndSurvivesSave(&quot;ja&quot;,&quot;バトル&quot;)" fullname="FitQuest.Tests.LocalizationTests.SelectedLanguageTranslatesAndSurvivesSave(&quot;ja&quot;,&quot;バトル&quot;)" methodname="SelectedLanguageTranslatesAndSurvivesSave" classname="FitQuest.Tests.LocalizationTests" runstate="Runnable" seed="2068610478" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000967" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1028" name="ProgressionTests" fullname="FitQuest.Tests.ProgressionTests" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.012603" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1035" name="CorruptSaveAndBackupArePreservedInsteadOfResettingProgress" fullname="FitQuest.Tests.ProgressionTests.CorruptSaveAndBackupArePreservedInsteadOfResettingProgress" methodname="CorruptSaveAndBackupArePreservedInsteadOfResettingProgress" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="870382891" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001758" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1032" name="DailyQuestCanOnlyBeClaimedOncePerDay" fullname="FitQuest.Tests.ProgressionTests.DailyQuestCanOnlyBeClaimedOncePerDay" methodname="DailyQuestCanOnlyBeClaimedOncePerDay" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="493228851" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000502" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1030" name="ExerciseGrowthConsumesPointsAndChangesPermanentStats" fullname="FitQuest.Tests.ProgressionTests.ExerciseGrowthConsumesPointsAndChangesPermanentStats" methodname="ExerciseGrowthConsumesPointsAndChangesPermanentStats" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="970387139" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000219" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1031" name="GearMustBeOwnedAndDuplicatesDoNotStack" fullname="FitQuest.Tests.ProgressionTests.GearMustBeOwnedAndDuplicatesDoNotStack" methodname="GearMustBeOwnedAndDuplicatesDoNotStack" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="821331559" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000227" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1029" name="GoldUpgradeCostsAndInsufficientBalanceAreEnforced" fullname="FitQuest.Tests.ProgressionTests.GoldUpgradeCostsAndInsufficientBalanceAreEnforced" methodname="GoldUpgradeCostsAndInsufficientBalanceAreEnforced" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="179517669" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000184" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1034" name="OfflineRewardIgnoresClockRollbackAndPreservesSubMinuteRemainder" fullname="FitQuest.Tests.ProgressionTests.OfflineRewardIgnoresClockRollbackAndPreservesSubMinuteRemainder" methodname="OfflineRewardIgnoresClockRollbackAndPreservesSubMinuteRemainder" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="1104232583" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.005471" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1033" name="OfflineRewardsCapAtEightHoursAndCannotRepeat" fullname="FitQuest.Tests.ProgressionTests.OfflineRewardsCapAtEightHoursAndCannotRepeat" methodname="OfflineRewardsCapAtEightHoursAndCannotRepeat" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="1997451685" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000251" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1036" name="VersionOneMigrationPreservesHealthLedgerAndCharacter" fullname="FitQuest.Tests.ProgressionTests.VersionOneMigrationPreservesHealthLedgerAndCharacter" methodname="VersionOneMigrationPreservesHealthLedgerAndCharacter" classname="FitQuest.Tests.ProgressionTests" runstate="Runnable" seed="1640699860" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.002024" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1037" name="ReleaseHardeningTests" fullname="FitQuest.Tests.ReleaseHardeningTests" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.008835" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1038" name="ArmorSwitchCannotExceedMaximumHealOrRevive" fullname="FitQuest.Tests.ReleaseHardeningTests.ArmorSwitchCannotExceedMaximumHealOrRevive" methodname="ArmorSwitchCannotExceedMaximumHealOrRevive" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="436071539" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000409" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1044" name="DefeatWaitsWithoutAttackingAndRecoversWithUpgrades" fullname="FitQuest.Tests.ReleaseHardeningTests.DefeatWaitsWithoutAttackingAndRecoversWithUpgrades" methodname="DefeatWaitsWithoutAttackingAndRecoversWithUpgrades" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="1036322082" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000182" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1040" name="ExerciseLevelUpRestoresUpgradedMaximumHealth" fullname="FitQuest.Tests.ReleaseHardeningTests.ExerciseLevelUpRestoresUpgradedMaximumHealth" methodname="ExerciseLevelUpRestoresUpgradedMaximumHealth" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="1750688541" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000145" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1039" name="FailedTemporaryWriteKeepsCommittedHealthAndAllowsRetry" fullname="FitQuest.Tests.ReleaseHardeningTests.FailedTemporaryWriteKeepsCommittedHealthAndAllowsRetry" methodname="FailedTemporaryWriteKeepsCommittedHealthAndAllowsRetry" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="1983766946" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.002676" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1042" name="InvalidNumericSaveDoesNotReplaceHealthyFile" fullname="FitQuest.Tests.ReleaseHardeningTests.InvalidNumericSaveDoesNotReplaceHealthyFile" methodname="InvalidNumericSaveDoesNotReplaceHealthyFile" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="27180701" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001027" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="JourneyRequiresFirstClearAndCannotRepeatAfterReload" fullname="FitQuest.Tests.ReleaseHardeningTests.JourneyRequiresFirstClearAndCannotRepeatAfterReload" methodname="JourneyRequiresFirstClearAndCannotRepeatAfterReload" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="1141538105" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001449" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1045" name="MockUsesTheSameFixedDayBoundaryAsRewards" fullname="FitQuest.Tests.ReleaseHardeningTests.MockUsesTheSameFixedDayBoundaryAsRewards" methodname="MockUsesTheSameFixedDayBoundaryAsRewards" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="1119115611" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.000227" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1043" name="VersionTwoMigrationKeepsExistingProgress" fullname="FitQuest.Tests.ReleaseHardeningTests.VersionTwoMigrationKeepsExistingProgress" methodname="VersionTwoMigrationKeepsExistingProgress" classname="FitQuest.Tests.ReleaseHardeningTests" runstate="Runnable" seed="52892895" result="Passed" start-time="2026-11-22 00:26:33Z" end-time="2026-11-22 00:26:33Z" duration="0.001006" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/jongseowon/Library/Application Support/FitQuest/FitQuestRPG/TestResults.xml
+Saving results to: /Users/jongseowon/Library/Application Support/FitQuest/FitQuestRPG/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

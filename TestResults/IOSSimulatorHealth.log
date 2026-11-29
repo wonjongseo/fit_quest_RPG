@@ -1,0 +1,5 @@
+Timestamp               Ty Process[PID:TID]
+2026-11-21 17:54:01.100 E  FitQuestRPG[59182:d769df] [com.apple.HealthKit:auth] FAILED prompting authorization request to share (
+), read (
+    HKQuantityTypeIdentifierStepCount
+), error Missing com.apple.developer.healthkit entitlement.

@@ -1,0 +1,9 @@
+Unity Device Simulator 플레이 상태 확인
+Mock 버튼: 경험치 +100
+재동기화: 추가 지급 없음
+저장 오류: 없음
+Scene: Main
+Screen: 1386 x 781
+Level: 15
+Stage: 9
+Gold: 2304

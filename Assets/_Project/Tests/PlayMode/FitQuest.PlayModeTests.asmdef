@@ -1,0 +1,5 @@
+{
+  "name": "FitQuest.PlayModeTests",
+  "references": ["FitQuest.Runtime", "Unity.ugui"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

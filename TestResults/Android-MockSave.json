@@ -1,0 +1,102 @@
+{
+    "Version": 3,
+    "ClaimedJourneyStages": [],
+    "Character": {
+        "Level": 3,
+        "Experience": 35,
+        "MaxHealth": 130,
+        "Health": 155,
+        "Attack": 18,
+        "Defense": 5,
+        "Agility": 1.0,
+        "CriticalRate": 0.10000000149011612,
+        "Stamina": 100,
+        "Gold": 366,
+        "Gems": 0,
+        "GrowthPoints": 1
+    },
+    "Stage": 4,
+    "Kills": 0,
+    "Equipment": [
+        {
+            "Slot": "weapon",
+            "ItemId": "weapon_1"
+        },
+        {
+            "Slot": "armor",
+            "ItemId": "armor_1"
+        }
+    ],
+    "Inventory": [
+        {
+            "Id": "weapon_1",
+            "Kind": "weapon",
+            "Tier": 1
+        },
+        {
+            "Id": "armor_1",
+            "Kind": "armor",
+            "Tier": 1
+        }
+    ],
+    "HealthHistory": [
+        {
+            "Day": "2026-11-21",
+            "RewardedSteps": 1000
+        }
+    ],
+    "Days": [
+        {
+            "Day": "2026-11-21",
+            "Kills": 15,
+            "Claimed": []
+        }
+    ],
+    "Journal": [
+        {
+            "Source": "boss",
+            "Utc": "2026-11-21T02:04:12.6251190Z",
+            "Gold": 72,
+            "Experience": 0,
+            "Growth": 0
+        },
+        {
+            "Source": "exercise",
+            "Utc": "2026-11-21T02:03:58.6368360Z",
+            "Gold": 0,
+            "Experience": 100,
+            "Growth": 1
+        },
+        {
+            "Source": "boss",
+            "Utc": "2026-11-21T02:03:47.2160960Z",
+            "Gold": 48,
+            "Experience": 0,
+            "Growth": 0
+        },
+        {
+            "Source": "boss",
+            "Utc": "2026-11-21T02:03:22.8228550Z",
+            "Gold": 24,
+            "Experience": 0,
+            "Growth": 0
+        }
+    ],
+    "AttackUpgrade": 0,
+    "HealthUpgrade": 0,
+    "GrowthAttack": 0,
+    "GrowthHealth": 0,
+    "HealthUtcOffsetMinutes": 540,
+    "ExerciseExperience": 100,
+    "PendingOfflineGold": 0,
+    "OfflineGoldEarned": 0,
+    "PendingOfflineSeconds": 15.943238,
+    "LastPlayedUtc": "2026-11-21T02:04:28.7047440Z",
+    "LastSyncUtc": "2026-11-21T02:04:28.7047410Z",
+    "Settings": {
+        "SoundEnabled": true,
+        "Language": "ko",
+        "OnboardingSeen": true,
+        "HealthConsent": true
+    }
+}

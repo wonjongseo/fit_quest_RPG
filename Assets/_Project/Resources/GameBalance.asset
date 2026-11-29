@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e80beddc3b300425bbca31b222626af8, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: FitQuest.Runtime::FitQuest.GameBalance
+  BaseExperience: 50
+  ExperiencePerLevel: 25
+  HealthPerLevel: 15
+  AttackPerLevel: 3
+  StepsPerExperience: 10
+  StepsPerGrowthPoint: 1000
+  MonstersPerStage: 5
+  PlayerAttackSeconds: 1
+  MonsterAttackSeconds: 1.5
+  CriticalMultiplier: 1.75
+  MonsterHealth: 35
+  MonsterAttack: 6
+  KillExperience: 2
+  KillGold: 8
+  JobUnlockLevel: 3
+  MaxSkillLevel: 10
+  MaxEnhancement: 10
+  EnhanceBaseCost: 60
+  EnhanceAttack: 2
+  EnhanceHealth: 10
+  SkillPowerPerLevel: 0.15
+  Jobs:
+  - Id: warrior
+    AttackBonus: 5
+    DefenseBonus: 0
+    SpeedMultiplier: 1
+    SkillMultiplier: 2.5
+    HealFraction: 0
+    SkillCooldown: 10
+  - Id: ranger
+    AttackBonus: 0
+    DefenseBonus: 0
+    SpeedMultiplier: 1.25
+    SkillMultiplier: 2
+    HealFraction: 0
+    SkillCooldown: 8
+  - Id: guardian
+    AttackBonus: 0
+    DefenseBonus: 6
+    SpeedMultiplier: 1
+    SkillMultiplier: 1.5
+    HealFraction: 0.15
+    SkillCooldown: 12
+  Regions:
+  - Id: forest
+    FirstStage: 1
+    HeavyEvery: 3
+    HealthMultiplier: 1
+    AttackMultiplier: 1
+    HeavyMultiplier: 1.6
+  - Id: ruins
+    FirstStage: 6
+    HeavyEvery: 2
+    HealthMultiplier: 1.15
+    AttackMultiplier: 1
+    HeavyMultiplier: 1.5
+  - Id: frost
+    FirstStage: 11
+    HeavyEvery: 3
+    HealthMultiplier: 1.25
+    AttackMultiplier: 1.1
+    HeavyMultiplier: 2
+  - Id: volcano
+    FirstStage: 16
+    HeavyEvery: 2
+    HealthMultiplier: 1.4
+    AttackMultiplier: 1.2
+    HeavyMultiplier: 1.8
+  WalkJourneyGold:
+  - 100
+  - 150
+  - 200
+  - 250
+  - 300
+  - 350
+  - 500
+  WalkDailyGold: 100
+  WalkGrowthReward: 1
